@@ -1,0 +1,56 @@
+{
+  "region": "catalonia",
+  "model": "catalonia",
+  "year": 2026,
+  "province": null,
+  "fitted": "2026-12-17",
+  "first_day": "2026-01-01",
+  "last_day": "2026-12-11",
+  "reports_to": "2026-12-11",
+  "municipalities": {
+    "file": "data/municipalities.csv",
+    "geo": "data/geo/municipalities.geojson",
+    "n": 947,
+    "in_range": 765,
+    "few_reports": 10,
+    "few_participants": 2,
+    "confirmed_by": {
+      "both": 441,
+      "reports": 0,
+      "status": 324
+    }
+  },
+  "known_range": {
+    "status_date": "2026-12-19"
+  },
+  "robustness": {
+    "comparison": "one report per participant, municipality and ISO week",
+    "presences": 7645,
+    "presences_comparison": 5054,
+    "measure": "the year's mean over the built-up areas",
+    "municipalities": 765,
+    "spearman": 0.94,
+    "spearman_solid": 0.96,
+    "solid": 118,
+    "top": 30,
+    "top_shared": 21,
+    "largest_fall": {
+      "from": 172,
+      "to": 495
+    }
+  },
+  "map_200m": {
+    "bounds": [
+      [40.5227899203319, 0.15920143526344],
+      [42.7085646069318, 3.33361133457043]
+    ],
+    "width": 1319,
+    "height": 1215,
+    "top": 0.15,
+    "geotiff_bytes": 2075265,
+    "squares": 613882,
+    "resolution_m": 200,
+    "file": "data/map_200m_2026.png",
+    "geotiff": "data/map_200m_2026.tif"
+  }
+}
