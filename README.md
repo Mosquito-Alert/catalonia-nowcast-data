@@ -1,23 +1,30 @@
 # Catalonia mosquito nowcast: data
 
-Daily estimates of the activity of the tiger mosquito (*Aedes albopictus*) in Catalonia, for a typical lowland town,
-from the smart-trap model of the Barcelona mosquito nowcast run with the mean weather of six urban areas of
-Catalonia, and the files of the site's maps of the tiger mosquito by municipality and at 200 m. This repository holds
-every estimate published by the site [labs.mosquitoalert.com/catalonia-nowcast](https://labs.mosquitoalert.com/catalonia-nowcast/),
+Daily estimates of the activity of the tiger mosquito (*Aedes albopictus*) in Catalonia, for
+Catalonia as a whole, for each of its municipalities and for each of its weather cells, from the smart-trap model of the Barcelona mosquito nowcast run with the weather of each of
+Catalonia's weather cells, and the files of the site's maps of the tiger mosquito by municipality and at 200 m. This repository holds every
+estimate published by the site [labs.mosquitoalert.com/catalonia-nowcast](https://labs.mosquitoalert.com/catalonia-nowcast/),
 and is updated every morning. The site's own code is in
 [Mosquito-Alert/catalonia-nowcast](https://github.com/Mosquito-Alert/catalonia-nowcast). The site is a preview: it is
 still being built, and the files below may change.
 
 The estimates come from the smart-trap model of the article *Nowcasting, Hindcasting, and Forecasting Urban Vector
 Mosquitoes for Public Health Decision-Making* (Palmer et al., submitted). Only Barcelona's smart traps feed this site:
-the model is the one that the [Barcelona mosquito nowcast](https://labs.mosquitoalert.com/barcelona-nowcast/) fits
-every morning to Barcelona's smart traps, run here with one hourly weather series for Catalonia, the mean of the
-ERA5-Land weather record over six low-lying urban areas, each with the same weight (Barcelona, the Vallès, Girona,
-Reus, Lleida and Manresa), and with the sunrise and sunset of Manresa, near their middle. The estimates end about six
-days before the day they are published, as the weather record does. The days after that, up to the day of
-publication, are given as provisional estimates, made with the weather of ECMWF's operational forecast model (IFS)
-for the same six areas, adjusted to ERA5-Land (for the day of publication itself, that morning's forecast). Each
-morning's issue replaces the provisional days of the day before, and they never enter the series.
+the model is the one that the [Barcelona mosquito nowcast](https://labs.mosquitoalert.com/barcelona-nowcast/)
+fits every morning to Barcelona's smart traps, run here hour by hour at each ERA5-Land weather cell under
+Catalonia's built-up areas (squares of 0.1°, about 10 km across), with the cell's weather record and sunrise and
+sunset. Catalonia's estimate is the cells' average weighted by Catalonia's built-up area in each (from the
+land cover map of the Institut Cartogràfic i Geològic de Catalunya, 2024; a cell that ERA5-Land counts as sea gives
+its built-up area to the nearest land cell), taken draw by draw over the model's 200 draws, so that the 90% interval
+is Catalonia's. Each municipality's estimate is the same average over the municipality's own built-up areas, and
+each weather cell's is the model with that cell's weather alone: from place to place they change only with the weather.
+The series was re-issued from 1 January 2025 when Catalonia's cells replaced the mean weather of six urban areas
+(`data/runs.csv` says so), and the municipalities' and the cells' series were added at the same time, their first issue
+estimating every day from 1 January 2025. The estimates end about six days before the day they are published, as the weather
+record does. The days after that, up to the day of publication, are given as provisional estimates, made with the
+weather of ECMWF's operational forecast model (IFS) at each cell, adjusted to ERA5-Land (for the day of publication
+itself, that morning's forecast). Each morning's issue replaces the provisional days of the day before, and they never enter the
+series.
 
 ## The files
 
@@ -28,10 +35,19 @@ values are rounded to four significant digits (the presence model's to three); t
 |---|---|
 | `data/series_citywide.csv` | The estimates of every day as first published: the expected catch of one smart trap (`smart_trap_catch_mean`), with its 90% interval (`_q05`, `_q95`), and the day each was published (`issue_date`). The days before the site's first run were estimated by that run. |
 | `data/provisional_citywide.csv` | The provisional days of the newest issue: the days after the last day of the series, up to the day of publication, with the same columns. Replaced every morning. |
+| `data/series_municipalities_YYYY.csv` | The estimates of every day as first published for each municipality of Catalonia, by its code (`muni`, INE's six digits): the expected catch of one smart trap over the municipality's built-up areas (`smart_trap_catch_mean`), with its 90% interval (`_q05`, `_q95`). One file per year. |
+| `data/provisional_municipalities.csv` | The provisional days of the newest issue for each municipality, with the same columns. Replaced every morning. |
+| `data/series_cells_YYYY.csv` | The same for each weather cell, by its code (`cell`), from that cell's weather alone; `held` marks a day with an hour whose temperature lies beyond those the model was fitted on, taken at the nearest it was. One file per year. |
+| `data/provisional_cells.csv` | The provisional days of the newest issue for each weather cell. Replaced every morning. |
+| `data/cells.json` | What the cells' files are: the number of cells, the grid's step, the years and days they cover, and the provisional days. |
+| `data/geo/cells.geojson` | The weather cells' squares (ERA5-Land, 0.1°), with their codes and grid points (`cell`, `latitude`, `longitude`); `sea` would mark a square that ERA5-Land counts as sea, drawn with a neighbouring cell's values, and is false for all: every square here has weather of its own. |
 | `data/hourly_citywide.csv` | The hourly forecast of the newest issue: the expected catch of one smart trap in each hour of the day of publication and the six days after it, with its 90% interval, from that morning's ECMWF forecast (IFS) adjusted to ERA5-Land. Each row is an hour, given by its start in UTC (`time_utc`) and in Catalonia (`date`, `hour`); `latest.json` gives each day's sunrise, sunset and total. Replaced every morning. |
+| `data/season.csv` | The season as each morning's issue saw it: start, end, peak and threshold, by the article's rule. |
+| `data/check_trap.csv` | The check against a smart trap that is not in the model, the trap of the Marimurtra Botanical Garden in Blanes: for each whole week of its work (`year`; `week`, its Monday), the female *Aedes* mosquitoes it caught (`caught`), the expected catch at its weather cell at the trap's own level (`expected`) and at the level of Barcelona's average smart trap (`expected_model`). Every day between the trap's first and last record of a year counts as a day of work: the trap sends no test signal. Replaced every morning. |
+| `data/check_trap.json` | What the check holds: the trap's place in each language, its weather cell, its level against Barcelona's average smart trap with its 95% interval, the weeks, the catch and the Spearman correlation of each year, and the days counted. |
 | `data/runs.csv` | One line for each morning's run: when it started and what it did. |
 | `data/latest.json` | The newest issue at a glance. |
-| `archive/as_issued/YYYY/MM/DD/` | Every morning's issue exactly as published, never revised: the new days of the series, the provisional days, the hourly forecast (`hourly_citywide.csv`, and `hourly_days.csv` with each day's sunrise, sunset and total), the run's record (the newest data of each source and the model's summary) and checksums (`SHA256SUMS`). On a morning when the weather record has not advanced, no day enters the series. |
+| `archive/as_issued/YYYY/MM/DD/` | Every morning's issue exactly as published, never revised: the new days of the series, the provisional days, the municipalities' and the weather cells' new days and provisional days (`series_municipalities.csv`, `series_cells.csv` and their `provisional_` files), the hourly forecast (`hourly_citywide.csv`, and `hourly_days.csv` with each day's sunrise, sunset and total), the run's record (the newest data of each source and the model's summary) and checksums (`SHA256SUMS`). On a morning when the weather record has not advanced, no day enters the series. |
 | `data/municipalities.csv` | Every municipality of Catalonia, by its code (`muni`), with its name and comarca: whether the tiger mosquito is recorded there (`in_range`) and how (`confirmed_by`: `status`, in Mosquito Alert's map of the species' status by municipality; `reports`, by a confirmed report; `both`), its status in that map (`status`: established, introduced or reported), and the year of its first report confirmed by Mosquito Alert's experts (`first_year`) and by the experts or, with high confidence, the AI (`first_year_reports`); the presence model's index over the municipality's built-up areas (`index_mean`, with its 90% interval `index_q05`, `index_q95`) and over all of it (`index_all_mean`, `index_all_q05`, `index_all_q95`); the number of reports since 2018 (`reports`); and two flags, for a value that rests on fewer than 10 reports (`few_reports`) or on the reports of one or two participants (`few_participants`). A municipality where the tiger mosquito is not recorded has no value. Rewritten when the model is fitted again. |
 | `data/geo/municipalities.geojson` | The municipalities' outlines, simplified by up to 100 m, with their codes and names (ICGC administrative divisions, CC BY 4.0). |
 | `data/map_200m_YYYY.png` | The 200 m map as the site draws it (Web Mercator); its bounds and colour scale are in `data/spatial.json`. |
@@ -41,12 +57,13 @@ values are rounded to four significant digits (the presence model's to three); t
 Each day's estimate is kept as it was first published: later data do not revise it. That makes it possible to
 check the nowcasts against what happened with exactly what was known each morning.
 
-**Expected catch of one smart trap**: the number of female tiger mosquitoes that an average Barcelona smart trap, in
-a typical year, would catch in a day under one weather series for Catalonia, the mean over six urban areas. The
-changes from day to day follow that mean weather; the course of the season through the weeks of the year is
-Barcelona's, and so is the level. The curve stands for a typical lowland town, not for any one place, and does not
-say how many mosquitoes Catalonia, or any one town, has. Each year's own level is left out, as in the article,
-because it cannot be known while the season is in progress, and so are the differences between traps.
+**Expected catch of one smart trap**: the number of female tiger mosquitoes that an average Barcelona smart trap,
+in a typical year, would catch in a day if it were placed in the built-up areas of Catalonia. The
+changes from day to day follow Catalonia's weather; the course of the season through the weeks of the year is
+Barcelona's, and so is the level. These estimates do not say how many mosquitoes Catalonia,
+or any one town, has. Each year's own level is left out, as
+in the article, because it cannot be known while the season is in progress, and so are the differences between
+traps.
 
 **The presence model's index** (the municipalities and the 200 m map): a model built from the reports of Mosquito
 Alert's participants across Catalonia since 2018. Each report of the tiger mosquito, identified by the project's
