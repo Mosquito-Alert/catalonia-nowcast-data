@@ -3,7 +3,7 @@
   "model": "catalonia",
   "year": 2026,
   "province": null,
-  "fitted": "2026-12-17",
+  "fitted": "2026-12-23",
   "first_day": "2026-01-01",
   "last_day": "2026-12-11",
   "reports_to": "2026-12-11",
@@ -18,6 +18,10 @@
       "both": 441,
       "reports": 0,
       "status": 324
+    },
+    "top": {
+      "built": 0.8,
+      "all": 0.3
     }
   },
   "known_range": {
@@ -29,16 +33,331 @@
     "presences_comparison": 5054,
     "measure": "the year's mean over the built-up areas",
     "municipalities": 765,
-    "spearman": 0.94,
-    "spearman_solid": 0.96,
+    "spearman": 0.88,
+    "spearman_solid": 0.95,
     "solid": 118,
     "top": 30,
     "top_shared": 21,
     "largest_fall": {
-      "from": 172,
-      "to": 495
+      "from": 203,
+      "to": 668
     }
   },
+  "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
+  "by_year": [
+    {
+      "year": 2018,
+      "first_day": "2018-01-01",
+      "last_day": "2018-12-31",
+      "municipalities": {
+        "file": "data/municipalities_2018.csv",
+        "n": 947,
+        "in_range": 289,
+        "confirmed_by": {
+          "both": 0,
+          "reports": 289,
+          "status": 0
+        }
+      },
+      "known_range": {
+        "status_date": null
+      },
+      "robustness": null,
+      "map": {
+        "bounds": [
+          [40.5502257738671, 0.15920143526344],
+          [42.4267428073978, 3.33361133457043]
+        ],
+        "width": 1319,
+        "height": 1041,
+        "top": 0.4,
+        "geotiff_bytes": 904822,
+        "squares": 222341,
+        "resolution_m": 200,
+        "file": "data/map_200m_2018.png",
+        "geotiff": "data/map_200m_2018.tif"
+      }
+    },
+    {
+      "year": 2019,
+      "first_day": "2019-01-01",
+      "last_day": "2019-12-31",
+      "municipalities": {
+        "file": "data/municipalities_2019.csv",
+        "n": 947,
+        "in_range": 315,
+        "confirmed_by": {
+          "both": 0,
+          "reports": 315,
+          "status": 0
+        }
+      },
+      "known_range": {
+        "status_date": null
+      },
+      "robustness": null,
+      "map": {
+        "bounds": [
+          [40.5502257738671, 0.15920143526344],
+          [42.4267428073978, 3.33361133457043]
+        ],
+        "width": 1319,
+        "height": 1041,
+        "top": 0.4,
+        "geotiff_bytes": 981692,
+        "squares": 244167,
+        "resolution_m": 200,
+        "file": "data/map_200m_2019.png",
+        "geotiff": "data/map_200m_2019.tif"
+      }
+    },
+    {
+      "year": 2020,
+      "first_day": "2020-01-01",
+      "last_day": "2020-12-31",
+      "municipalities": {
+        "file": "data/municipalities_2020.csv",
+        "n": 947,
+        "in_range": 352,
+        "confirmed_by": {
+          "both": 0,
+          "reports": 352,
+          "status": 0
+        }
+      },
+      "known_range": {
+        "status_date": null
+      },
+      "robustness": null,
+      "map": {
+        "bounds": [
+          [40.5502257738671, 0.15920143526344],
+          [42.4267428073978, 3.33361133457043]
+        ],
+        "width": 1319,
+        "height": 1041,
+        "top": 0.4,
+        "geotiff_bytes": 1070970,
+        "squares": 272595,
+        "resolution_m": 200,
+        "file": "data/map_200m_2020.png",
+        "geotiff": "data/map_200m_2020.tif"
+      }
+    },
+    {
+      "year": 2021,
+      "first_day": "2021-01-01",
+      "last_day": "2021-12-31",
+      "municipalities": {
+        "file": "data/municipalities_2021.csv",
+        "n": 947,
+        "in_range": 365,
+        "confirmed_by": {
+          "both": 0,
+          "reports": 365,
+          "status": 0
+        }
+      },
+      "known_range": {
+        "status_date": null
+      },
+      "robustness": null,
+      "map": {
+        "bounds": [
+          [40.5227899203319, 0.15920143526344],
+          [42.4267428073978, 3.33361133457043]
+        ],
+        "width": 1319,
+        "height": 1056,
+        "top": 0.4,
+        "geotiff_bytes": 1127528,
+        "squares": 289017,
+        "resolution_m": 200,
+        "file": "data/map_200m_2021.png",
+        "geotiff": "data/map_200m_2021.tif"
+      }
+    },
+    {
+      "year": 2022,
+      "first_day": "2022-01-01",
+      "last_day": "2022-12-31",
+      "municipalities": {
+        "file": "data/municipalities_2022.csv",
+        "n": 947,
+        "in_range": 373,
+        "confirmed_by": {
+          "both": 0,
+          "reports": 373,
+          "status": 0
+        }
+      },
+      "known_range": {
+        "status_date": null
+      },
+      "robustness": null,
+      "map": {
+        "bounds": [
+          [40.5227899203319, 0.15920143526344],
+          [42.4267428073978, 3.33361133457043]
+        ],
+        "width": 1319,
+        "height": 1056,
+        "top": 0.4,
+        "geotiff_bytes": 1154394,
+        "squares": 297925,
+        "resolution_m": 200,
+        "file": "data/map_200m_2022.png",
+        "geotiff": "data/map_200m_2022.tif"
+      }
+    },
+    {
+      "year": 2023,
+      "first_day": "2023-01-01",
+      "last_day": "2023-12-31",
+      "municipalities": {
+        "file": "data/municipalities_2023.csv",
+        "n": 947,
+        "in_range": 418,
+        "confirmed_by": {
+          "both": 0,
+          "reports": 418,
+          "status": 0
+        }
+      },
+      "known_range": {
+        "status_date": null
+      },
+      "robustness": null,
+      "map": {
+        "bounds": [
+          [40.5227899203319, 0.15920143526344],
+          [42.4267428073978, 3.33361133457043]
+        ],
+        "width": 1319,
+        "height": 1056,
+        "top": 0.4,
+        "geotiff_bytes": 1260120,
+        "squares": 331846,
+        "resolution_m": 200,
+        "file": "data/map_200m_2023.png",
+        "geotiff": "data/map_200m_2023.tif"
+      }
+    },
+    {
+      "year": 2024,
+      "first_day": "2024-01-01",
+      "last_day": "2024-12-31",
+      "municipalities": {
+        "file": "data/municipalities_2024.csv",
+        "n": 947,
+        "in_range": 426,
+        "confirmed_by": {
+          "both": 0,
+          "reports": 426,
+          "status": 0
+        }
+      },
+      "known_range": {
+        "status_date": null
+      },
+      "robustness": null,
+      "map": {
+        "bounds": [
+          [40.5227899203319, 0.15920143526344],
+          [42.4267428073978, 3.33361133457043]
+        ],
+        "width": 1319,
+        "height": 1056,
+        "top": 0.4,
+        "geotiff_bytes": 1281166,
+        "squares": 338714,
+        "resolution_m": 200,
+        "file": "data/map_200m_2024.png",
+        "geotiff": "data/map_200m_2024.tif"
+      }
+    },
+    {
+      "year": 2025,
+      "first_day": "2025-01-01",
+      "last_day": "2025-12-31",
+      "municipalities": {
+        "file": "data/municipalities_2025.csv",
+        "n": 947,
+        "in_range": 435,
+        "confirmed_by": {
+          "both": 0,
+          "reports": 435,
+          "status": 0
+        }
+      },
+      "known_range": {
+        "status_date": null
+      },
+      "robustness": null,
+      "map": {
+        "bounds": [
+          [40.5227899203319, 0.15920143526344],
+          [42.4267428073978, 3.33361133457043]
+        ],
+        "width": 1319,
+        "height": 1056,
+        "top": 0.4,
+        "geotiff_bytes": 1305560,
+        "squares": 345835,
+        "resolution_m": 200,
+        "file": "data/map_200m_2025.png",
+        "geotiff": "data/map_200m_2025.tif"
+      }
+    },
+    {
+      "year": 2026,
+      "first_day": "2026-01-01",
+      "last_day": "2026-12-11",
+      "municipalities": {
+        "file": "data/municipalities_2026.csv",
+        "n": 947,
+        "in_range": 765,
+        "confirmed_by": {
+          "both": 441,
+          "reports": 0,
+          "status": 324
+        }
+      },
+      "known_range": {
+        "status_date": "2026-12-19"
+      },
+      "robustness": {
+        "comparison": "one report per participant, municipality and ISO week",
+        "presences": 7645,
+        "presences_comparison": 5054,
+        "measure": "the year's mean over the built-up areas",
+        "municipalities": 765,
+        "spearman": 0.88,
+        "spearman_solid": 0.95,
+        "solid": 118,
+        "top": 30,
+        "top_shared": 21,
+        "largest_fall": {
+          "from": 203,
+          "to": 668
+        }
+      },
+      "map": {
+        "bounds": [
+          [40.5227899203319, 0.15920143526344],
+          [42.7085646069318, 3.33361133457043]
+        ],
+        "width": 1319,
+        "height": 1215,
+        "top": 0.4,
+        "geotiff_bytes": 2090234,
+        "squares": 613882,
+        "resolution_m": 200,
+        "file": "data/map_200m_2026.png",
+        "geotiff": "data/map_200m_2026.tif"
+      }
+    }
+  ],
   "map_200m": {
     "bounds": [
       [40.5227899203319, 0.15920143526344],
@@ -46,8 +365,8 @@
     ],
     "width": 1319,
     "height": 1215,
-    "top": 0.15,
-    "geotiff_bytes": 2075265,
+    "top": 0.4,
+    "geotiff_bytes": 2090234,
     "squares": 613882,
     "resolution_m": 200,
     "file": "data/map_200m_2026.png",

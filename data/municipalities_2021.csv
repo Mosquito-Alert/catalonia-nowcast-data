@@ -1,0 +1,948 @@
+muni,name,comarca,year,in_range,first_year,first_year_reports,confirmed_by,status,presence_mean,presence_q05,presence_q95,presence_all_mean,presence_all_q05,presence_all_q95,reports,few_reports,few_participants
+080018,Abrera,Baix Llobregat,2021,TRUE,2015,2015,reports,established,0.19,0.117,0.282,0.0548,0.0328,0.0839,7,TRUE,FALSE
+080023,Aguilar de Segarra,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080039,Alella,Maresme,2021,TRUE,2014,2014,reports,established,0.301,0.19,0.433,0.1,0.0622,0.147,6,TRUE,FALSE
+080044,Alpens,Lluçanès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080057,l'Ametlla del Vallès,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.302,0.208,0.403,0.105,0.0708,0.143,11,FALSE,FALSE
+080060,Arenys de Mar,Maresme,2021,TRUE,2015,2015,reports,established,0.457,0.346,0.575,0.187,0.133,0.248,10,FALSE,FALSE
+080076,Arenys de Munt,Maresme,2021,TRUE,2014,2014,reports,established,0.406,0.287,0.533,0.0611,0.0391,0.0887,8,TRUE,FALSE
+080082,Argençola,Anoia,2021,TRUE,2021,2021,reports,established,0.455,0.187,0.72,0.0577,0.0111,0.142,1,TRUE,TRUE
+080095,Argentona,Maresme,2021,TRUE,2014,2014,reports,established,0.31,0.214,0.419,0.0628,0.0409,0.0888,8,TRUE,FALSE
+080109,Artés,Bages,2021,TRUE,2015,2015,reports,established,0.467,0.299,0.649,0.0823,0.0406,0.141,5,TRUE,FALSE
+080116,Avià,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080121,Avinyó,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080137,Avinyonet del Penedès,Alt Penedès,2021,TRUE,2014,2014,reports,established,0.385,0.158,0.635,0.036,0.00988,0.0811,1,TRUE,TRUE
+080142,Aiguafreda,Osona,2021,TRUE,2019,2019,reports,established,0.32,0.124,0.566,0.045,0.0146,0.0913,1,TRUE,TRUE
+080155,Badalona,Barcelonès,2021,TRUE,2014,2014,reports,established,0.17,0.14,0.199,0.0968,0.0797,0.114,213,FALSE,FALSE
+080168,Bagà,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080174,Balenyà,Osona,2021,TRUE,2018,2018,reports,established,0.327,0.189,0.513,0.0563,0.0258,0.107,5,TRUE,FALSE
+080180,Balsareny,Bages,2021,TRUE,2015,2015,reports,established,0.306,0.14,0.495,0.0349,0.0113,0.0714,2,TRUE,TRUE
+080193,Barcelona,Barcelonès,2021,TRUE,2014,2014,reports,established,0.065,0.0529,0.0771,0.0467,0.038,0.0554,1183,FALSE,FALSE
+080207,Begues,Baix Llobregat,2021,TRUE,2015,2015,reports,established,0.48,0.358,0.605,0.0547,0.0344,0.0812,9,TRUE,FALSE
+080214,Bellprat,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080229,Berga,Berguedà,2021,TRUE,2014,2014,reports,established,0.323,0.191,0.471,0.0631,0.0332,0.104,79,FALSE,FALSE
+080235,Bigues i Riells del Fai,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.548,0.454,0.646,0.127,0.099,0.161,19,FALSE,FALSE
+080240,Borredà,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080253,el Bruc,Anoia,2021,TRUE,2020,2020,reports,established,0.367,0.162,0.622,0.0327,0.00951,0.0776,1,TRUE,TRUE
+080266,el Brull,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080272,les Cabanyes,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080288,Cabrera d'Anoia,Anoia,2021,TRUE,2016,2016,reports,established,0.669,0.538,0.788,0.107,0.0705,0.15,13,FALSE,FALSE
+080291,Cabrera de Mar,Maresme,2021,TRUE,2014,2014,reports,established,0.189,0.104,0.283,0.0644,0.0343,0.0988,4,TRUE,FALSE
+080305,Cabrils,Maresme,2021,TRUE,2015,2015,reports,established,0.538,0.45,0.629,0.239,0.196,0.287,28,FALSE,FALSE
+080312,Calaf,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080327,Caldes d'Estrac,Maresme,2021,TRUE,2015,2015,reports,established,0.49,0.255,0.727,0.329,0.167,0.506,2,TRUE,TRUE
+080333,Caldes de Montbui,Vallès Oriental,2021,TRUE,2015,2015,reports,established,0.789,0.747,0.831,0.256,0.218,0.298,226,FALSE,FALSE
+080348,Calders,Moianès,2021,TRUE,2018,2018,reports,established,0.479,0.249,0.712,0.0506,0.016,0.107,2,TRUE,TRUE
+080351,Calella,Maresme,2021,TRUE,2014,2014,reports,established,0.358,0.267,0.458,0.1,0.071,0.134,15,FALSE,FALSE
+080364,Calonge de Segarra,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080370,Calldetenes,Osona,2021,TRUE,2019,2019,reports,established,0.332,0.129,0.585,0.0729,0.0241,0.147,1,TRUE,TRUE
+080386,Callús,Bages,2021,TRUE,2015,2015,reports,established,0.443,0.236,0.655,0.0745,0.0271,0.144,3,TRUE,TRUE
+080399,Campins,Vallès Oriental,2021,TRUE,2015,2015,reports,established,0.918,0.837,0.969,0.349,0.195,0.53,7,TRUE,TRUE
+080403,Canet de Mar,Maresme,2021,TRUE,2014,2014,reports,established,0.29,0.173,0.432,0.105,0.0606,0.162,4,TRUE,FALSE
+080410,Canovelles,Vallès Oriental,2021,TRUE,2016,2016,reports,established,0.152,0.0923,0.222,0.0645,0.0387,0.0956,9,TRUE,FALSE
+080425,Cànoves i Samalús,Vallès Oriental,2021,TRUE,2020,2020,reports,established,0.542,0.404,0.669,0.0679,0.0419,0.0993,8,TRUE,FALSE
+080431,Canyelles,Garraf,2021,TRUE,2014,2014,reports,established,0.368,0.224,0.523,0.0831,0.0479,0.125,8,TRUE,FALSE
+080446,Capellades,Anoia,2021,TRUE,2016,2016,reports,established,0.41,0.228,0.602,0.129,0.0653,0.211,3,TRUE,TRUE
+080459,Capolat,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080462,Cardedeu,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.202,0.14,0.273,0.0548,0.0368,0.076,11,FALSE,FALSE
+080478,Cardona,Bages,2021,TRUE,2014,2014,reports,established,0.189,0.0635,0.358,0.0179,0.00464,0.0403,0,TRUE,FALSE
+080484,Carme,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080497,Casserres,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080500,Castellar del Riu,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080517,Castellar del Vallès,Vallès Occidental,2021,TRUE,2014,2014,reports,established,0.143,0.0874,0.206,0.0231,0.0136,0.0347,11,FALSE,FALSE
+080522,Castellar de n'Hug,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080538,Castellbell i el Vilar,Bages,2021,TRUE,2018,2018,reports,established,0.496,0.342,0.657,0.0798,0.0434,0.133,7,TRUE,FALSE
+080543,Castellbisbal,Vallès Occidental,2021,TRUE,2015,2015,reports,established,0.0813,0.0407,0.142,0.0222,0.0108,0.0401,4,TRUE,FALSE
+080556,Castellcir,Moianès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080569,Castelldefels,Baix Llobregat,2021,TRUE,2014,2014,reports,established,0.236,0.184,0.291,0.145,0.112,0.18,39,FALSE,FALSE
+080575,Castell de l'Areny,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080581,Castellet i la Gornal,Alt Penedès,2021,TRUE,2015,2015,reports,established,0.189,0.0774,0.343,0.0149,0.0055,0.0309,2,TRUE,TRUE
+080594,Castellfollit del Boix,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080608,Castellfollit de Riubregós,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080615,Castellgalí,Bages,2021,TRUE,2016,2016,reports,established,0.235,0.123,0.383,0.0344,0.016,0.0633,2,TRUE,TRUE
+080620,Castellnou de Bages,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080636,Castellolí,Anoia,2021,TRUE,2020,2020,reports,established,0.413,0.19,0.653,0.0668,0.0194,0.144,2,TRUE,TRUE
+080641,Castellterçol,Moianès,2021,TRUE,2019,2019,reports,established,0.351,0.17,0.579,0.0391,0.0131,0.0876,2,TRUE,TRUE
+080654,Castellví de la Marca,Alt Penedès,2021,TRUE,2019,2019,reports,established,0.339,0.112,0.642,0.0312,0.00657,0.0806,1,TRUE,TRUE
+080667,Castellví de Rosanes,Baix Llobregat,2021,TRUE,2021,2021,reports,established,0.501,0.345,0.66,0.0771,0.0432,0.124,6,TRUE,FALSE
+080673,Centelles,Osona,2021,TRUE,2015,2015,reports,established,0.119,0.0341,0.252,0.0183,0.00479,0.0418,0,TRUE,FALSE
+080689,Cervelló,Baix Llobregat,2021,TRUE,2016,2016,reports,established,0.218,0.146,0.305,0.0396,0.0256,0.0573,10,FALSE,FALSE
+080692,Collbató,Baix Llobregat,2021,TRUE,2014,2014,reports,established,0.298,0.165,0.456,0.0445,0.0229,0.0736,4,TRUE,FALSE
+080706,Collsuspina,Moianès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080713,Copons,Anoia,2021,TRUE,2015,2015,reports,established,0.364,0.0978,0.698,0.0429,0.00519,0.126,0,TRUE,FALSE
+080728,Corbera de Llobregat,Baix Llobregat,2021,TRUE,2016,2016,reports,established,0.408,0.318,0.498,0.132,0.101,0.165,24,FALSE,FALSE
+080734,Cornellà de Llobregat,Baix Llobregat,2021,TRUE,2014,2014,reports,established,0.0757,0.0518,0.104,0.0622,0.0425,0.0858,22,FALSE,FALSE
+080749,Cubelles,Garraf,2021,TRUE,2017,2017,reports,established,0.395,0.298,0.495,0.135,0.0987,0.173,36,FALSE,FALSE
+080752,Dosrius,Maresme,2021,TRUE,2014,2014,reports,established,0.446,0.303,0.602,0.054,0.0313,0.0871,5,TRUE,FALSE
+080765,Esparreguera,Baix Llobregat,2021,TRUE,2015,2015,reports,established,0.311,0.215,0.409,0.0648,0.0421,0.0893,12,FALSE,FALSE
+080771,Esplugues de Llobregat,Baix Llobregat,2021,TRUE,2015,2015,reports,established,0.212,0.167,0.264,0.161,0.127,0.201,62,FALSE,FALSE
+080787,l'Espunyola,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080790,l'Estany,Moianès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080804,Fígols,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080811,Fogars de Montclús,Vallès Oriental,2021,TRUE,2015,2015,reports,established,0.782,0.632,0.9,0.235,0.118,0.38,6,TRUE,TRUE
+080826,Fogars de la Selva,Selva,2021,TRUE,2014,2014,reports,established,0.212,0.0798,0.375,0.0206,0.00649,0.0414,0,TRUE,FALSE
+080832,Folgueroles,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080847,Fonollosa,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080850,Font-rubí,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080863,les Franqueses del Vallès,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.291,0.228,0.362,0.0743,0.056,0.0956,32,FALSE,FALSE
+080879,Gallifa,Vallès Occidental,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080885,la Garriga,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.27,0.183,0.361,0.0564,0.0366,0.078,11,FALSE,FALSE
+080898,Gavà,Baix Llobregat,2021,TRUE,2015,2015,reports,established,0.28,0.222,0.348,0.0747,0.0574,0.0967,34,FALSE,FALSE
+080902,Gaià,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080919,Gelida,Alt Penedès,2021,TRUE,2015,2015,reports,established,0.493,0.366,0.618,0.0713,0.0459,0.105,23,FALSE,FALSE
+080924,Gironella,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080930,Gisclareny,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080945,la Granada,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080958,Granera,Moianès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+080961,Granollers,Vallès Oriental,2021,TRUE,2015,2015,reports,established,0.183,0.143,0.233,0.101,0.0788,0.13,56,FALSE,FALSE
+080977,Gualba,Vallès Oriental,2021,TRUE,2015,2015,reports,established,0.37,0.175,0.593,0.0503,0.017,0.11,1,TRUE,TRUE
+080983,Sant Salvador de Guardiola,Bages,2021,TRUE,2014,2014,reports,established,0.322,0.159,0.506,0.0392,0.0157,0.0713,2,TRUE,TRUE
+080996,Guardiola de Berguedà,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081000,Gurb,Osona,2021,TRUE,2018,2018,reports,established,0.095,0.0378,0.185,0.0126,0.0047,0.026,1,TRUE,TRUE
+081017,l'Hospitalet de Llobregat,Barcelonès,2021,TRUE,2014,2014,reports,established,0.0515,0.0391,0.0652,0.0447,0.0339,0.0566,62,FALSE,FALSE
+081022,Igualada,Anoia,2021,TRUE,2014,2014,reports,established,0.18,0.116,0.266,0.119,0.0757,0.177,19,FALSE,FALSE
+081038,Jorba,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081043,la Llacuna,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081056,la Llagosta,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.104,0.0379,0.2,0.0465,0.0166,0.0937,2,TRUE,TRUE
+081069,Llinars del Vallès,Vallès Oriental,2021,TRUE,2019,2019,reports,established,0.214,0.127,0.31,0.0377,0.021,0.0575,5,TRUE,FALSE
+081075,Lliçà d'Amunt,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.67,0.601,0.729,0.249,0.214,0.284,84,FALSE,FALSE
+081081,Lliçà de Vall,Vallès Oriental,2021,TRUE,2015,2015,reports,established,0.177,0.109,0.264,0.0753,0.0455,0.114,6,TRUE,FALSE
+081094,Lluçà,Lluçanès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081108,Malgrat de Mar,Maresme,2021,TRUE,2015,2015,reports,established,0.394,0.313,0.481,0.16,0.124,0.203,21,FALSE,FALSE
+081115,Malla,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081120,Manlleu,Osona,2021,TRUE,2018,2018,reports,established,0.219,0.118,0.339,0.0536,0.0277,0.0871,5,TRUE,FALSE
+081136,Manresa,Bages,2021,TRUE,2014,2014,reports,established,0.135,0.0857,0.2,0.0359,0.0223,0.0542,24,FALSE,FALSE
+081141,Martorell,Baix Llobregat,2021,TRUE,2018,2018,reports,established,0.154,0.0922,0.233,0.0776,0.046,0.12,8,TRUE,FALSE
+081154,Martorelles,Vallès Oriental,2021,TRUE,2020,2020,reports,established,0.216,0.12,0.331,0.111,0.0609,0.173,5,TRUE,FALSE
+081167,les Masies de Roda,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081173,les Masies de Voltregà,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081189,el Masnou,Maresme,2021,TRUE,2015,2015,reports,established,0.188,0.115,0.285,0.131,0.0791,0.199,6,TRUE,FALSE
+081192,Masquefa,Anoia,2021,TRUE,2014,2014,reports,established,0.407,0.269,0.56,0.0866,0.0526,0.129,8,TRUE,FALSE
+081206,Matadepera,Vallès Occidental,2021,TRUE,2015,2015,reports,established,0.314,0.213,0.417,0.0648,0.0422,0.0896,12,FALSE,FALSE
+081213,Mataró,Maresme,2021,TRUE,2015,2015,reports,established,0.49,0.446,0.538,0.251,0.225,0.28,417,FALSE,FALSE
+081228,Mediona,Alt Penedès,2021,TRUE,2016,2016,reports,established,0.437,0.233,0.652,0.0404,0.0155,0.0783,3,TRUE,FALSE
+081234,Molins de Rei,Baix Llobregat,2021,TRUE,2015,2015,reports,established,0.27,0.192,0.358,0.0685,0.0464,0.0938,14,FALSE,FALSE
+081249,Mollet del Vallès,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.042,0.0223,0.0684,0.0189,0.00999,0.0309,6,TRUE,FALSE
+081252,Montcada i Reixac,Vallès Occidental,2021,TRUE,2014,2014,reports,established,0.118,0.0772,0.17,0.0376,0.0243,0.0547,14,FALSE,FALSE
+081265,Montgat,Maresme,2021,TRUE,2016,2016,reports,established,0.142,0.0649,0.248,0.0706,0.0315,0.126,2,TRUE,TRUE
+081271,Monistrol de Montserrat,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081287,Monistrol de Calders,Moianès,2021,TRUE,2014,2014,reports,established,0.419,0.133,0.762,0.0393,0.00632,0.117,0,TRUE,FALSE
+081290,Muntanyola,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081304,Montclar,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081311,Montesquiu,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081326,Montmajor,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081332,Montmaneu,Anoia,2021,TRUE,2016,2016,reports,introduced,0.313,0.0754,0.644,0.0413,0.00518,0.124,0,TRUE,FALSE
+081347,Figaró-Montmany,Vallès Oriental,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081350,Montmeló,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.107,0.0557,0.178,0.072,0.037,0.121,4,TRUE,FALSE
+081363,Montornès del Vallès,Vallès Oriental,2021,TRUE,2015,2015,reports,established,0.123,0.0707,0.197,0.0528,0.0298,0.085,6,TRUE,FALSE
+081379,Montseny,Vallès Oriental,2021,TRUE,2020,2020,reports,established,0.519,0.256,0.76,0.077,0.02,0.169,2,TRUE,TRUE
+081385,Moià,Moianès,2021,TRUE,2020,2020,reports,established,0.339,0.193,0.491,0.0356,0.0155,0.0635,6,TRUE,FALSE
+081398,Mura,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081402,Navarcles,Bages,2021,TRUE,2020,2020,reports,established,0.475,0.272,0.698,0.147,0.0726,0.251,2,TRUE,TRUE
+081419,Navàs,Bages,2021,TRUE,2017,2017,reports,established,0.29,0.144,0.452,0.0265,0.00973,0.0537,3,TRUE,TRUE
+081424,la Nou de Berguedà,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081430,Òdena,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081445,Olvan,Berguedà,2021,TRUE,2015,2015,reports,established,0.262,0.113,0.448,0.034,0.0106,0.0712,4,TRUE,TRUE
+081458,Olèrdola,Alt Penedès,2021,TRUE,2014,2014,reports,established,0.225,0.138,0.334,0.0317,0.0178,0.0504,10,FALSE,FALSE
+081461,Olesa de Bonesvalls,Alt Penedès,2021,TRUE,2015,2015,reports,established,0.327,0.14,0.525,0.0309,0.0108,0.0586,2,TRUE,TRUE
+081477,Olesa de Montserrat,Baix Llobregat,2021,TRUE,2014,2014,reports,established,0.316,0.214,0.429,0.0784,0.0507,0.112,9,TRUE,FALSE
+081483,Olivella,Garraf,2021,TRUE,2021,2021,reports,established,0.469,0.355,0.578,0.0517,0.0351,0.0707,12,FALSE,FALSE
+081496,Olost,Lluçanès,2021,TRUE,2017,2017,reports,established,0.25,0.0703,0.517,0.0265,0.0048,0.075,0,TRUE,FALSE
+081509,Orís,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081516,Oristà,Lluçanès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081521,Orpí,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081537,Òrrius,Maresme,2021,TRUE,2019,2019,reports,established,0.8,0.683,0.897,0.188,0.104,0.297,9,TRUE,FALSE
+081542,Pacs del Penedès,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081555,Palafolls,Maresme,2021,TRUE,2015,2015,reports,established,0.509,0.421,0.597,0.138,0.107,0.175,22,FALSE,FALSE
+081568,Palau-solità i Plegamans,Vallès Occidental,2021,TRUE,2016,2016,reports,established,0.261,0.187,0.335,0.0996,0.0704,0.128,21,FALSE,FALSE
+081574,Pallejà,Baix Llobregat,2021,TRUE,2015,2015,reports,established,0.366,0.273,0.466,0.122,0.0877,0.159,13,FALSE,FALSE
+081580,el Papiol,Baix Llobregat,2021,TRUE,2014,2014,reports,established,0.142,0.0389,0.305,0.0305,0.00755,0.0692,0,TRUE,FALSE
+081593,Parets del Vallès,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.0973,0.058,0.151,0.0528,0.0312,0.0828,8,TRUE,FALSE
+081607,Perafita,Lluçanès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081614,Piera,Anoia,2021,TRUE,2015,2015,reports,established,0.299,0.178,0.446,0.0422,0.0239,0.0656,5,TRUE,FALSE
+081629,els Hostalets de Pierola,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081635,Pineda de Mar,Maresme,2021,TRUE,2014,2014,reports,established,0.356,0.275,0.453,0.132,0.0993,0.173,15,FALSE,FALSE
+081640,el Pla del Penedès,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081653,la Pobla de Claramunt,Anoia,2021,TRUE,2015,2015,reports,established,0.251,0.111,0.444,0.0375,0.0138,0.0787,1,TRUE,TRUE
+081666,la Pobla de Lillet,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081672,Polinyà,Vallès Occidental,2021,TRUE,2015,2015,reports,established,0.164,0.0839,0.269,0.0613,0.0302,0.104,4,TRUE,FALSE
+081688,Pontons,Alt Penedès,2021,TRUE,2017,2017,reports,established,0.328,0.0984,0.631,0.0244,0.00447,0.0643,0,TRUE,FALSE
+081691,el Prat de Llobregat,Baix Llobregat,2021,TRUE,2015,2015,reports,established,0.159,0.114,0.21,0.0661,0.0458,0.091,33,FALSE,FALSE
+081705,els Prats de Rei,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081712,Prats de Lluçanès,Lluçanès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081727,Premià de Mar,Maresme,2021,TRUE,2014,2014,reports,established,0.413,0.333,0.502,0.326,0.26,0.399,29,FALSE,FALSE
+081748,Puigdàlber,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081751,Puig-reig,Berguedà,2021,TRUE,2015,2015,reports,established,0.144,0.0399,0.299,0.0147,0.0032,0.0351,0,TRUE,FALSE
+081764,Pujalt,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081770,la Quar,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081786,Rajadell,Bages,2021,TRUE,2016,2016,reports,established,0.535,0.272,0.814,0.109,0.0276,0.273,2,TRUE,TRUE
+081799,Rellinars,Vallès Occidental,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081803,Ripollet,Vallès Occidental,2021,TRUE,2014,2014,reports,established,0.0667,0.028,0.125,0.0457,0.0192,0.0864,3,TRUE,TRUE
+081810,la Roca del Vallès,Vallès Oriental,2021,TRUE,2015,2015,reports,established,0.0754,0.034,0.138,0.0135,0.00585,0.0256,1,TRUE,TRUE
+081825,el Pont de Vilomara i Rocafort,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081831,Roda de Ter,Osona,2021,TRUE,2018,2018,reports,established,0.409,0.209,0.629,0.218,0.106,0.353,3,TRUE,FALSE
+081846,Rubí,Vallès Occidental,2021,TRUE,2014,2014,reports,established,0.18,0.135,0.23,0.0712,0.0527,0.0915,46,FALSE,FALSE
+081859,Rubió,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081878,Sabadell,Vallès Occidental,2021,TRUE,2014,2014,reports,established,0.0956,0.0731,0.121,0.0465,0.0355,0.059,99,FALSE,FALSE
+081884,Sagàs,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081897,Sant Pere Sallavinera,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081901,Saldes,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081918,Sallent,Bages,2021,TRUE,2020,2020,reports,established,0.274,0.145,0.436,0.0404,0.0172,0.0755,4,TRUE,FALSE
+081923,Santpedor,Bages,2021,TRUE,2018,2018,reports,established,0.349,0.22,0.479,0.0625,0.0353,0.0941,7,TRUE,FALSE
+081939,Sant Iscle de Vallalta,Maresme,2021,TRUE,2015,2015,reports,established,0.374,0.147,0.625,0.0362,0.01,0.0794,0,TRUE,FALSE
+081944,Sant Adrià de Besòs,Barcelonès,2021,TRUE,2015,2015,reports,established,0.0145,0.00611,0.0268,0.0118,0.00493,0.0219,3,TRUE,FALSE
+081957,Sant Agustí de Lluçanès,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+081960,Sant Andreu de la Barca,Baix Llobregat,2021,TRUE,2014,2014,reports,established,0.261,0.19,0.342,0.168,0.121,0.221,13,FALSE,FALSE
+081976,Sant Andreu de Llavaneres,Maresme,2021,TRUE,2014,2014,reports,established,0.288,0.201,0.399,0.101,0.0682,0.142,10,FALSE,FALSE
+081982,Sant Antoni de Vilamajor,Vallès Oriental,2021,TRUE,2015,2015,reports,established,0.266,0.173,0.375,0.064,0.0404,0.093,7,TRUE,FALSE
+081995,Sant Bartomeu del Grau,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082009,Sant Boi de Llobregat,Baix Llobregat,2021,TRUE,2016,2016,reports,established,0.275,0.226,0.329,0.119,0.0973,0.144,87,FALSE,FALSE
+082016,Sant Boi de Lluçanès,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082021,Sant Celoni,Vallès Oriental,2021,TRUE,2016,2016,reports,established,0.823,0.791,0.86,0.256,0.213,0.302,281,FALSE,FALSE
+082037,Sant Cebrià de Vallalta,Maresme,2021,TRUE,2015,2015,reports,established,0.795,0.732,0.859,0.202,0.163,0.251,39,FALSE,FALSE
+082042,Sant Climent de Llobregat,Baix Llobregat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082055,Sant Cugat del Vallès,Vallès Occidental,2021,TRUE,2014,2014,reports,established,0.216,0.175,0.262,0.087,0.0702,0.106,128,FALSE,FALSE
+082068,Sant Cugat Sesgarrigues,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082074,Sant Esteve de Palautordera,Vallès Oriental,2021,TRUE,2020,2020,reports,established,0.75,0.614,0.867,0.179,0.109,0.276,9,TRUE,FALSE
+082080,Sant Esteve Sesrovires,Baix Llobregat,2021,TRUE,2014,2014,reports,established,0.297,0.213,0.393,0.103,0.0713,0.14,13,FALSE,FALSE
+082093,Sant Fost de Campsentelles,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.255,0.168,0.353,0.0634,0.0405,0.0895,9,TRUE,FALSE
+082107,Sant Feliu de Codines,Vallès Oriental,2021,TRUE,2017,2017,reports,established,0.443,0.292,0.603,0.068,0.038,0.107,6,TRUE,FALSE
+082114,Sant Feliu de Llobregat,Baix Llobregat,2021,TRUE,2014,2014,reports,established,0.251,0.189,0.314,0.0933,0.0694,0.12,26,FALSE,FALSE
+082129,Sant Feliu Sasserra,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082135,Sant Fruitós de Bages,Bages,2021,TRUE,2017,2017,reports,established,0.251,0.131,0.405,0.0641,0.0312,0.112,4,TRUE,FALSE
+082140,Vilassar de Dalt,Maresme,2021,TRUE,2014,2014,reports,established,0.32,0.217,0.445,0.0831,0.0534,0.122,7,TRUE,FALSE
+082153,Sant Hipòlit de Voltregà,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082166,Sant Jaume de Frontanyà,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082172,Sant Joan Despí,Baix Llobregat,2021,TRUE,2015,2015,reports,established,0.129,0.0845,0.18,0.0747,0.0487,0.105,18,FALSE,FALSE
+082188,Sant Joan de Vilatorrada,Bages,2021,TRUE,2020,2020,reports,established,0.163,0.0752,0.29,0.0244,0.0103,0.0468,2,TRUE,TRUE
+082191,Vilassar de Mar,Maresme,2021,TRUE,2015,2015,reports,established,0.162,0.0872,0.255,0.0907,0.0474,0.145,4,TRUE,TRUE
+082205,Sant Julià de Vilatorta,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082212,Sant Just Desvern,Baix Llobregat,2021,TRUE,2014,2014,reports,established,0.16,0.112,0.214,0.0636,0.0438,0.0863,23,FALSE,FALSE
+082227,Sant Llorenç d'Hortons,Alt Penedès,2021,TRUE,2015,2015,reports,established,0.35,0.212,0.509,0.0361,0.0191,0.0597,7,TRUE,TRUE
+082233,Sant Llorenç Savall,Vallès Occidental,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082248,Sant Martí de Centelles,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082251,Sant Martí d'Albars,Lluçanès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082264,Sant Martí de Tous,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082270,Sant Martí Sarroca,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082286,Sant Martí Sesgueioles,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082299,Sant Mateu de Bages,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082303,Premià de Dalt,Maresme,2021,TRUE,2015,2015,reports,established,0.232,0.127,0.345,0.0942,0.0502,0.143,4,TRUE,TRUE
+082310,Sant Pere de Ribes,Garraf,2021,TRUE,2015,2015,reports,established,0.151,0.0816,0.237,0.0233,0.0123,0.0378,9,TRUE,FALSE
+082325,Sant Pere de Riudebitlles,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082331,Sant Pere de Torelló,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082346,Sant Pere de Vilamajor,Vallès Oriental,2021,TRUE,2015,2015,reports,established,0.704,0.624,0.777,0.121,0.0931,0.153,50,FALSE,FALSE
+082359,Sant Pol de Mar,Maresme,2021,TRUE,2015,2015,reports,established,0.585,0.467,0.696,0.19,0.138,0.248,11,FALSE,FALSE
+082362,Sant Quintí de Mediona,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082378,Sant Quirze de Besora,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082384,Sant Quirze del Vallès,Vallès Occidental,2021,TRUE,2015,2015,reports,established,0.21,0.155,0.277,0.0793,0.0569,0.106,23,FALSE,FALSE
+082397,Sant Quirze Safaja,Moianès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082401,Sant Sadurní d'Anoia,Alt Penedès,2021,TRUE,2014,2014,reports,established,0.0848,0.0299,0.167,0.0148,0.00504,0.0302,1,TRUE,TRUE
+082418,Sant Sadurní d'Osormort,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082423,Marganell,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082439,Santa Cecília de Voltregà,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082444,Santa Coloma de Cervelló,Baix Llobregat,2021,TRUE,2020,2020,reports,established,0.207,0.108,0.331,0.046,0.0228,0.0757,4,TRUE,FALSE
+082457,Santa Coloma de Gramenet,Barcelonès,2021,TRUE,2014,2014,reports,established,0.0464,0.0284,0.0681,0.0271,0.0166,0.0398,12,FALSE,FALSE
+082460,Santa Eugènia de Berga,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082476,Santa Eulàlia de Riuprimer,Osona,2021,TRUE,2018,2018,reports,established,0.424,0.189,0.699,0.0673,0.0176,0.166,2,TRUE,TRUE
+082482,Santa Eulàlia de Ronçana,Vallès Oriental,2021,TRUE,2016,2016,reports,established,0.383,0.278,0.508,0.108,0.0748,0.148,11,FALSE,FALSE
+082495,Santa Fe del Penedès,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082508,Santa Margarida de Montbui,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082515,Santa Margarida i els Monjos,Alt Penedès,2021,TRUE,2017,2017,reports,established,0.139,0.0476,0.266,0.0248,0.00804,0.0502,1,TRUE,TRUE
+082520,Barberà del Vallès,Vallès Occidental,2021,TRUE,2015,2015,reports,established,0.0388,0.0205,0.0659,0.027,0.0142,0.0458,6,TRUE,FALSE
+082536,Santa Maria de Besora,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082541,l'Esquirol,Osona,2021,TRUE,2018,2018,reports,established,0.459,0.23,0.692,0.0729,0.0225,0.157,2,TRUE,TRUE
+082554,Santa Maria de Merlès,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082567,Santa Maria de Martorelles,Vallès Oriental,2021,TRUE,2020,2020,reports,established,0.368,0.131,0.639,0.0298,0.00748,0.0672,1,TRUE,TRUE
+082573,Santa Maria de Miralles,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082589,Santa Maria d'Oló,Moianès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082592,Santa Maria de Palautordera,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.42,0.332,0.508,0.101,0.0755,0.129,21,FALSE,FALSE
+082606,Santa Perpètua de Mogoda,Vallès Occidental,2021,TRUE,2014,2014,reports,established,0.108,0.0746,0.153,0.0533,0.0367,0.076,17,FALSE,FALSE
+082613,Santa Susanna,Maresme,2021,TRUE,2014,2014,reports,established,0.229,0.117,0.367,0.0443,0.0214,0.0756,2,TRUE,TRUE
+082628,Sant Vicenç de Castellet,Bages,2021,TRUE,2015,2015,reports,established,0.21,0.0959,0.372,0.0321,0.0128,0.0644,2,TRUE,TRUE
+082634,Sant Vicenç dels Horts,Baix Llobregat,2021,TRUE,2016,2016,reports,established,0.157,0.0922,0.243,0.0727,0.0423,0.114,6,TRUE,FALSE
+082649,Sant Vicenç de Montalt,Maresme,2021,TRUE,2014,2014,reports,established,0.33,0.214,0.463,0.133,0.0844,0.191,7,TRUE,FALSE
+082652,Sant Vicenç de Torelló,Osona,2021,TRUE,2019,2019,reports,established,0.331,0.188,0.491,0.0647,0.0313,0.108,6,TRUE,TRUE
+082665,Cerdanyola del Vallès,Vallès Occidental,2021,TRUE,2014,2014,reports,established,0.119,0.0895,0.154,0.0381,0.0284,0.0495,53,FALSE,FALSE
+082671,Sentmenat,Vallès Occidental,2021,TRUE,2016,2016,reports,established,0.192,0.093,0.316,0.0313,0.0139,0.0558,3,TRUE,FALSE
+082687,Cercs,Berguedà,2021,TRUE,2020,2020,reports,established,0.147,0.0502,0.301,0.0129,0.00353,0.0316,1,TRUE,TRUE
+082690,Seva,Osona,2021,TRUE,2021,2021,reports,established,0.283,0.12,0.484,0.0401,0.0142,0.0802,1,TRUE,TRUE
+082704,Sitges,Garraf,2021,TRUE,2014,2014,reports,established,0.191,0.125,0.271,0.0351,0.0221,0.0516,31,FALSE,FALSE
+082711,Sobremunt,Lluçanès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082726,Sora,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082732,Subirats,Alt Penedès,2021,TRUE,2016,2016,reports,established,0.466,0.301,0.644,0.0546,0.0253,0.096,7,TRUE,FALSE
+082747,Súria,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082750,Tavèrnoles,Osona,2021,TRUE,2018,2018,reports,established,0.565,0.281,0.82,0.107,0.0263,0.258,2,TRUE,TRUE
+082763,Tagamanent,Vallès Oriental,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082779,Talamanca,Bages,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082785,Taradell,Osona,2021,TRUE,2020,2020,reports,established,0.395,0.248,0.56,0.0682,0.0364,0.113,6,TRUE,FALSE
+082798,Terrassa,Vallès Occidental,2021,TRUE,2014,2014,reports,established,0.0783,0.0578,0.102,0.0261,0.0192,0.034,90,FALSE,FALSE
+082802,Tavertet,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082819,Teià,Maresme,2021,TRUE,2020,2020,reports,established,0.286,0.171,0.417,0.0893,0.0512,0.134,5,TRUE,FALSE
+082824,Tiana,Maresme,2021,TRUE,2018,2018,reports,established,0.569,0.494,0.651,0.146,0.121,0.177,30,FALSE,FALSE
+082830,Tona,Osona,2021,TRUE,2020,2020,reports,introduced,0.324,0.198,0.46,0.0626,0.0352,0.0976,6,TRUE,FALSE
+082845,Tordera,Maresme,2021,TRUE,2014,2014,reports,established,0.751,0.704,0.795,0.172,0.145,0.202,119,FALSE,FALSE
+082858,Torelló,Osona,2021,TRUE,2015,2015,reports,established,0.366,0.251,0.496,0.0859,0.0543,0.124,12,FALSE,FALSE
+082861,la Torre de Claramunt,Anoia,2021,TRUE,2016,2016,reports,established,0.37,0.219,0.549,0.0695,0.0384,0.112,4,TRUE,FALSE
+082877,Torrelavit,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082883,Torrelles de Foix,Alt Penedès,2021,TRUE,2018,2018,reports,established,0.433,0.185,0.682,0.0454,0.0137,0.0946,1,TRUE,TRUE
+082896,Torrelles de Llobregat,Baix Llobregat,2021,TRUE,2014,2014,reports,established,0.506,0.381,0.637,0.0964,0.0659,0.134,8,TRUE,FALSE
+082900,Ullastrell,Vallès Occidental,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082917,Vacarisses,Vallès Occidental,2021,TRUE,2015,2015,reports,established,0.418,0.317,0.518,0.0647,0.045,0.0873,18,FALSE,FALSE
+082922,Vallbona d'Anoia,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082938,Vallcebre,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082943,Vallgorguina,Vallès Oriental,2021,TRUE,2015,2015,reports,established,0.432,0.234,0.646,0.0555,0.0237,0.0994,2,TRUE,TRUE
+082956,Vallirana,Baix Llobregat,2021,TRUE,2014,2014,reports,established,0.365,0.293,0.438,0.0937,0.0731,0.115,33,FALSE,FALSE
+082969,Vallromanes,Vallès Oriental,2021,TRUE,2014,2014,reports,established,0.15,0.0758,0.252,0.0315,0.0155,0.0543,4,TRUE,FALSE
+082975,Veciana,Anoia,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+082981,Vic,Osona,2021,TRUE,2014,2014,reports,established,0.168,0.107,0.238,0.0505,0.031,0.0735,21,FALSE,FALSE
+082994,Vilada,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+083008,Viladecavalls,Vallès Occidental,2021,TRUE,2017,2017,reports,established,0.652,0.595,0.706,0.182,0.153,0.214,158,FALSE,FALSE
+083015,Viladecans,Baix Llobregat,2021,TRUE,2015,2015,reports,established,0.0757,0.0432,0.116,0.0265,0.0149,0.0407,10,FALSE,FALSE
+083020,Vilanova del Camí,Anoia,2021,TRUE,2016,2016,reports,established,0.195,0.0844,0.344,0.0389,0.0155,0.0733,2,TRUE,TRUE
+083036,Vilanova de Sau,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+083041,Vilobí del Penedès,Alt Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+083054,Vilafranca del Penedès,Alt Penedès,2021,TRUE,2015,2015,reports,established,0.206,0.135,0.286,0.058,0.0377,0.0826,44,FALSE,FALSE
+083067,Vilalba Sasserra,Vallès Oriental,2021,TRUE,2021,2021,reports,established,0.444,0.192,0.713,0.0484,0.0125,0.115,1,TRUE,TRUE
+083073,Vilanova i la Geltrú,Garraf,2021,TRUE,2015,2015,reports,established,0.164,0.111,0.228,0.0521,0.0346,0.0738,41,FALSE,FALSE
+083089,Viver i Serrateix,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+089019,Rupit i Pruit,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+089024,Vilanova del Vallès,Vallès Oriental,2021,TRUE,2015,2015,reports,established,0.3,0.213,0.402,0.0671,0.046,0.0937,16,FALSE,FALSE
+089030,Sant Julià de Cerdanyola,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+089045,Badia del Vallès,Vallès Occidental,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+089058,la Palma de Cervelló,Baix Llobregat,2021,TRUE,2018,2018,reports,established,0.19,0.0697,0.341,0.0332,0.0111,0.0651,1,TRUE,TRUE
+170010,Agullana,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170025,Aiguaviva,Gironès,2021,TRUE,2019,2019,reports,established,0.275,0.115,0.5,0.0484,0.0164,0.106,1,TRUE,TRUE
+170031,Albanyà,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170046,Albons,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170059,el Far d'Empordà,Alt Empordà,2021,TRUE,2017,2017,reports,established,0.264,0.0913,0.52,0.0445,0.012,0.106,0,TRUE,FALSE
+170062,Alp,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170078,Amer,Selva,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170084,Anglès,Selva,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170097,Arbúcies,Selva,2021,TRUE,2018,2018,reports,established,0.39,0.285,0.495,0.0477,0.0282,0.0711,14,FALSE,FALSE
+170101,Argelaguer,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170118,l'Armentera,Alt Empordà,2021,TRUE,2016,2016,reports,established,0.523,0.232,0.8,0.0851,0.0286,0.169,0,TRUE,FALSE
+170123,Avinyonet de Puigventós,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170139,Begur,Baix Empordà,2021,TRUE,2014,2014,reports,established,0.351,0.239,0.472,0.0843,0.0555,0.117,15,FALSE,FALSE
+170144,la Vajol,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170157,Banyoles,Pla de l'Estany,2021,TRUE,2014,2014,reports,established,0.274,0.183,0.384,0.107,0.0697,0.151,18,FALSE,FALSE
+170160,Bàscara,Alt Empordà,2021,TRUE,2017,2017,reports,established,0.559,0.345,0.763,0.104,0.0408,0.194,3,TRUE,TRUE
+170182,Bellcaire d'Empordà,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170195,Besalú,Garrotxa,2021,TRUE,2015,2015,reports,established,0.781,0.628,0.906,0.327,0.207,0.484,14,FALSE,FALSE
+170209,Bescanó,Gironès,2021,TRUE,2016,2016,reports,established,0.411,0.273,0.553,0.0539,0.0294,0.0847,5,TRUE,FALSE
+170216,Beuda,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170221,la Bisbal d'Empordà,Baix Empordà,2021,TRUE,2014,2014,reports,established,0.22,0.126,0.335,0.0291,0.0153,0.048,7,TRUE,FALSE
+170237,Blanes,Selva,2021,TRUE,2014,2014,reports,established,0.35,0.294,0.407,0.122,0.0998,0.144,190,FALSE,FALSE
+170242,Bolvir,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170255,Bordils,Gironès,2021,TRUE,2020,2020,reports,established,0.424,0.258,0.584,0.0853,0.0437,0.136,3,TRUE,FALSE
+170268,Borrassà,Alt Empordà,2021,TRUE,2020,2020,reports,established,0.52,0.258,0.784,0.102,0.0309,0.221,1,TRUE,TRUE
+170274,Breda,Selva,2021,TRUE,2015,2015,reports,established,0.518,0.377,0.658,0.133,0.0881,0.185,8,TRUE,FALSE
+170280,Brunyola i Sant Martí Sapresa,Selva,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170293,Boadella i les Escaules,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170307,Cabanes,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170314,Cabanelles,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170329,Cadaqués,Alt Empordà,2021,TRUE,2018,2018,reports,established,0.365,0.202,0.55,0.0402,0.0177,0.0703,5,TRUE,FALSE
+170335,Caldes de Malavella,Selva,2021,TRUE,2014,2014,reports,established,0.218,0.135,0.328,0.0307,0.0178,0.0487,6,TRUE,FALSE
+170340,Calonge i Sant Antoni,Baix Empordà,2021,TRUE,2014,2014,reports,established,0.307,0.229,0.393,0.0701,0.0507,0.0922,40,FALSE,FALSE
+170353,Camós,Pla de l'Estany,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170366,Campdevànol,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170372,Campelles,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170388,Campllong,Gironès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170391,Camprodon,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170405,Canet d'Adri,Gironès,2021,TRUE,2020,2020,reports,established,0.588,0.276,0.851,0.107,0.0225,0.255,1,TRUE,TRUE
+170412,Cantallops,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170427,Capmany,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170433,Queralbs,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170448,Cassà de la Selva,Gironès,2021,TRUE,2020,2020,reports,established,0.565,0.469,0.657,0.102,0.0724,0.135,30,FALSE,FALSE
+170464,Castellfollit de la Roca,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170470,Castelló d'Empúries,Alt Empordà,2021,TRUE,2014,2014,reports,established,0.333,0.227,0.443,0.0667,0.0434,0.0937,12,FALSE,FALSE
+170486,"Castell d'Aro, Platja d'Aro i s'Agaró",Baix Empordà,2021,TRUE,2014,2014,reports,established,0.15,0.0947,0.21,0.049,0.0308,0.0689,15,FALSE,FALSE
+170499,Celrà,Gironès,2021,TRUE,2016,2016,reports,established,0.83,0.78,0.872,0.337,0.275,0.398,391,FALSE,TRUE
+170502,Cervià de Ter,Gironès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170519,Cistella,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170524,Siurana,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170545,Colera,Alt Empordà,2021,TRUE,2015,2015,reports,established,0.665,0.502,0.821,0.0872,0.0404,0.166,6,TRUE,FALSE
+170558,Colomers,Baix Empordà,2021,TRUE,2019,2019,reports,established,0.457,0.182,0.722,0.0555,0.0139,0.119,1,TRUE,TRUE
+170561,Cornellà del Terri,Pla de l'Estany,2021,TRUE,2015,2015,reports,established,0.56,0.402,0.721,0.117,0.0631,0.194,13,FALSE,FALSE
+170577,Corçà,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170583,Crespià,Pla de l'Estany,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170600,Darnius,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170617,Das,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170622,l'Escala,Alt Empordà,2021,TRUE,2015,2015,reports,established,0.463,0.364,0.562,0.17,0.131,0.21,27,FALSE,FALSE
+170638,Espinelves,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170643,Espolla,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170656,Esponellà,Pla de l'Estany,2021,TRUE,2018,2018,reports,established,0.718,0.536,0.865,0.156,0.0704,0.277,5,TRUE,TRUE
+170669,Figueres,Alt Empordà,2021,TRUE,2014,2014,reports,established,0.13,0.0742,0.201,0.0414,0.0233,0.0655,10,FALSE,FALSE
+170675,Flaçà,Gironès,2021,TRUE,2017,2017,reports,established,0.636,0.438,0.811,0.132,0.0588,0.244,3,TRUE,TRUE
+170681,Foixà,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170694,Fontanals de Cerdanya,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170708,Fontanilles,Baix Empordà,2021,TRUE,2015,2015,reports,established,0.356,0.105,0.684,0.0373,0.00634,0.105,0,TRUE,FALSE
+170715,Fontcoberta,Pla de l'Estany,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170736,Fornells de la Selva,Gironès,2021,TRUE,2015,2015,reports,established,0.489,0.372,0.601,0.128,0.0861,0.175,12,FALSE,FALSE
+170741,Fortià,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170754,Garrigàs,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170767,Garrigoles,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170773,Garriguella,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170789,Ger,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170792,Girona,Gironès,2021,TRUE,2014,2014,reports,established,0.392,0.333,0.451,0.136,0.113,0.16,300,FALSE,FALSE
+170806,Gombrèn,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170813,Gualta,Baix Empordà,2021,TRUE,2021,2021,reports,established,0.235,0.0916,0.45,0.051,0.0171,0.108,1,TRUE,TRUE
+170828,Guils de Cerdanya,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170834,Hostalric,Selva,2021,TRUE,2020,2020,reports,established,0.455,0.325,0.591,0.174,0.114,0.247,12,FALSE,FALSE
+170849,Isòvol,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170852,Jafre,Baix Empordà,2021,TRUE,2020,2020,reports,established,0.511,0.238,0.789,0.0865,0.0232,0.195,1,TRUE,TRUE
+170865,la Jonquera,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170871,Juià,Gironès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170887,Lladó,Alt Empordà,2021,TRUE,2016,2016,reports,established,0.527,0.212,0.853,0.103,0.0179,0.282,0,TRUE,FALSE
+170890,Llagostera,Gironès,2021,TRUE,2019,2019,reports,established,0.212,0.107,0.349,0.017,0.00749,0.0314,2,TRUE,TRUE
+170904,Llambilles,Gironès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170911,Llanars,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170926,Llançà,Alt Empordà,2021,TRUE,2015,2015,reports,established,0.466,0.332,0.606,0.0643,0.0401,0.095,11,FALSE,FALSE
+170932,Llers,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170947,Llívia,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170950,Lloret de Mar,Selva,2021,TRUE,2014,2014,reports,established,0.321,0.252,0.391,0.0701,0.0537,0.0874,51,FALSE,FALSE
+170963,les Llosses,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170979,Madremanya,Gironès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170985,Maià de Montcal,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+170998,Meranges,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171002,Masarac i Vilarnadal,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171019,Massanes,Selva,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171024,Maçanet de Cabrenys,Alt Empordà,2021,TRUE,2021,2021,reports,established,0.731,0.461,0.932,0.164,0.0386,0.381,1,TRUE,TRUE
+171030,Maçanet de la Selva,Selva,2021,TRUE,2016,2016,reports,established,0.326,0.194,0.47,0.0542,0.0301,0.0847,4,TRUE,FALSE
+171058,Mieres,Garrotxa,2021,TRUE,2019,2019,reports,established,0.444,0.184,0.732,0.069,0.0151,0.17,1,TRUE,TRUE
+171061,Mollet de Peralada,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171077,Molló,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171096,Montagut i Oix,Garrotxa,2021,TRUE,2016,2016,reports,established,0.406,0.2,0.637,0.04,0.0114,0.093,2,TRUE,TRUE
+171100,Mont-ras,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171117,Navata,Alt Empordà,2021,TRUE,2017,2017,reports,established,0.577,0.33,0.824,0.12,0.0444,0.249,1,TRUE,TRUE
+171122,Ogassa,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171143,Olot,Garrotxa,2021,TRUE,2015,2015,reports,established,0.261,0.175,0.355,0.0659,0.0425,0.0924,24,FALSE,FALSE
+171156,Ordis,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171169,Osor,Selva,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171175,Palafrugell,Baix Empordà,2021,TRUE,2014,2014,reports,established,0.162,0.108,0.229,0.0411,0.0269,0.059,22,FALSE,FALSE
+171181,Palamós,Baix Empordà,2021,TRUE,2014,2014,reports,established,0.232,0.154,0.315,0.0601,0.0385,0.0843,18,FALSE,FALSE
+171194,Palau de Santa Eulàlia,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171208,Palau-saverdera,Alt Empordà,2021,TRUE,2015,2015,reports,established,0.489,0.226,0.766,0.0706,0.0204,0.158,1,TRUE,TRUE
+171215,Palau-sator,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171236,Palol de Revardit,Pla de l'Estany,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171241,Pals,Baix Empordà,2021,TRUE,2019,2019,reports,established,0.327,0.213,0.447,0.0617,0.0372,0.0918,9,TRUE,FALSE
+171254,Pardines,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171267,Parlavà,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171289,Pau,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171292,Pedret i Marzà,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171306,la Pera,Baix Empordà,2021,TRUE,2018,2018,reports,established,0.451,0.261,0.666,0.0797,0.0327,0.158,3,TRUE,FALSE
+171328,Peralada,Alt Empordà,2021,TRUE,2015,2015,reports,established,0.28,0.111,0.504,0.0338,0.0102,0.0756,0,TRUE,FALSE
+171334,les Planes d'Hostoles,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171349,Planoles,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171352,Pont de Molins,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171365,Pontós,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171371,Porqueres,Pla de l'Estany,2021,TRUE,2020,2020,reports,established,0.287,0.157,0.446,0.0349,0.0159,0.0628,2,TRUE,TRUE
+171387,Portbou,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171390,les Preses,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171404,el Port de la Selva,Alt Empordà,2021,TRUE,2018,2018,reports,established,0.381,0.187,0.585,0.0315,0.011,0.0634,1,TRUE,TRUE
+171411,Puigcerdà,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171426,Quart,Gironès,2021,TRUE,2016,2016,reports,established,0.27,0.13,0.443,0.0231,0.00872,0.0461,1,TRUE,TRUE
+171432,Rabós,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171447,Regencós,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171450,Ribes de Freser,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171463,Riells i Viabrea,Selva,2021,TRUE,2016,2016,reports,established,0.565,0.475,0.649,0.095,0.0725,0.121,34,FALSE,FALSE
+171479,Ripoll,Ripollès,2021,TRUE,2019,2019,reports,introduced,0.231,0.0869,0.42,0.0311,0.00866,0.0676,3,TRUE,FALSE
+171485,Riudarenes,Selva,2021,TRUE,2015,2015,reports,established,0.476,0.31,0.666,0.0687,0.0325,0.131,5,TRUE,FALSE
+171498,Riudaura,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171501,Riudellots de la Selva,Selva,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171518,Riumors,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171523,Roses,Alt Empordà,2021,TRUE,2014,2014,reports,established,0.468,0.356,0.574,0.0921,0.0631,0.126,25,FALSE,FALSE
+171539,Rupià,Baix Empordà,2021,TRUE,2020,2020,reports,established,0.906,0.815,0.966,0.381,0.219,0.574,9,TRUE,TRUE
+171544,Sales de Llierca,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171557,Salt,Gironès,2021,TRUE,2014,2014,reports,established,0.357,0.266,0.452,0.159,0.114,0.207,23,FALSE,FALSE
+171576,Sant Andreu Salou,Gironès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171582,Sant Climent Sescebes,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171595,Sant Feliu de Buixalleu,Selva,2021,TRUE,2014,2014,reports,established,0.265,0.147,0.418,0.0326,0.0146,0.0609,4,TRUE,FALSE
+171609,Sant Feliu de Guíxols,Baix Empordà,2021,TRUE,2015,2015,reports,established,0.144,0.0829,0.215,0.0367,0.0207,0.0555,11,FALSE,FALSE
+171616,Sant Feliu de Pallerols,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171621,Sant Ferriol,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171637,Sant Gregori,Gironès,2021,TRUE,2015,2015,reports,established,0.284,0.164,0.437,0.0295,0.0145,0.0529,4,TRUE,TRUE
+171642,Sant Hilari Sacalm,Selva,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171655,Sant Jaume de Llierca,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171668,Sant Jordi Desvalls,Gironès,2021,TRUE,2017,2017,reports,established,0.462,0.214,0.732,0.0727,0.0203,0.162,0,TRUE,FALSE
+171674,Sant Joan de les Abadesses,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171680,Sant Joan de Mollet,Gironès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171693,Sant Julià de Ramis,Gironès,2021,TRUE,2018,2018,reports,established,0.539,0.376,0.701,0.107,0.0604,0.168,5,TRUE,FALSE
+171707,Vallfogona de Ripollès,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171714,Sant Llorenç de la Muga,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171729,Sant Martí de Llémena,Gironès,2021,TRUE,2015,2015,reports,established,0.461,0.176,0.759,0.052,0.0101,0.138,0,TRUE,FALSE
+171735,Sant Martí Vell,Gironès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171740,Sant Miquel de Campmajor,Pla de l'Estany,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171753,Sant Miquel de Fluvià,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171766,Sant Mori,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171772,Sant Pau de Segúries,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171788,Sant Pere Pescador,Alt Empordà,2021,TRUE,2015,2015,reports,established,0.317,0.173,0.484,0.0567,0.0274,0.0981,3,TRUE,TRUE
+171805,Santa Coloma de Farners,Selva,2021,TRUE,2014,2014,reports,established,0.314,0.208,0.428,0.0369,0.0212,0.0575,9,TRUE,FALSE
+171812,Santa Cristina d'Aro,Baix Empordà,2021,TRUE,2014,2014,reports,established,0.253,0.174,0.341,0.0279,0.0181,0.04,14,FALSE,FALSE
+171827,Santa Llogaia d'Àlguema,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171833,Sant Aniol de Finestres,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171848,Santa Pau,Garrotxa,2021,TRUE,2017,2017,reports,established,0.636,0.45,0.81,0.13,0.055,0.239,5,TRUE,FALSE
+171851,Sant Joan les Fonts,Garrotxa,2021,TRUE,2019,2019,reports,established,0.394,0.205,0.597,0.0685,0.0252,0.137,3,TRUE,FALSE
+171864,Sarrià de Ter,Gironès,2021,TRUE,2016,2016,reports,established,0.282,0.14,0.449,0.0883,0.0407,0.151,2,TRUE,TRUE
+171870,"Saus, Camallera i Llampaies",Alt Empordà,2021,TRUE,2015,2015,reports,established,0.65,0.399,0.869,0.138,0.0458,0.289,1,TRUE,TRUE
+171886,la Selva de Mar,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171899,la Cellera de Ter,Selva,2021,TRUE,2020,2020,reports,established,0.408,0.217,0.62,0.0654,0.0244,0.13,2,TRUE,TRUE
+171903,Serinyà,Pla de l'Estany,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171910,Serra de Daró,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171925,Setcases,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171931,Sils,Selva,2021,TRUE,2017,2017,reports,established,0.339,0.176,0.525,0.0554,0.0251,0.0979,2,TRUE,TRUE
+171946,Susqueda,Selva,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171959,la Tallada d'Empordà,Baix Empordà,2021,TRUE,2018,2018,reports,established,0.553,0.331,0.773,0.0944,0.0352,0.191,3,TRUE,TRUE
+171962,Terrades,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171978,Torrent,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+171984,Torroella de Fluvià,Alt Empordà,2021,TRUE,2020,2020,reports,established,0.537,0.29,0.777,0.0718,0.0231,0.158,2,TRUE,TRUE
+171997,Torroella de Montgrí,Baix Empordà,2021,TRUE,2015,2015,reports,established,0.325,0.243,0.415,0.0428,0.0288,0.0595,28,FALSE,FALSE
+172001,Tortellà,Garrotxa,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172018,Toses,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172023,Tossa de Mar,Selva,2021,TRUE,2014,2014,reports,established,0.48,0.382,0.588,0.0654,0.0454,0.0916,17,FALSE,FALSE
+172039,Ultramort,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172044,Ullà,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172057,Ullastret,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172060,Urús,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172076,la Vall d'en Bas,Garrotxa,2021,TRUE,2019,2019,reports,established,0.396,0.216,0.609,0.0685,0.0246,0.145,3,TRUE,TRUE
+172082,la Vall de Bianya,Garrotxa,2021,TRUE,2015,2015,reports,established,0.359,0.182,0.579,0.0548,0.0174,0.12,2,TRUE,TRUE
+172095,Vall-llobrega,Baix Empordà,2021,TRUE,2019,2019,reports,established,0.237,0.0824,0.443,0.0407,0.0128,0.083,1,TRUE,TRUE
+172109,Ventalló,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172116,Verges,Baix Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172121,Vidrà,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172137,Vidreres,Selva,2021,TRUE,2015,2015,reports,established,0.461,0.335,0.581,0.0687,0.0439,0.0973,11,FALSE,FALSE
+172142,Vilabertran,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172155,Vilablareix,Gironès,2021,TRUE,2014,2014,reports,established,0.141,0.0602,0.244,0.0384,0.0159,0.0684,1,TRUE,TRUE
+172168,Viladasens,Gironès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172174,Viladamat,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172180,Vilademuls,Pla de l'Estany,2021,TRUE,2021,2021,reports,established,0.584,0.334,0.799,0.116,0.0381,0.231,2,TRUE,TRUE
+172207,Viladrau,Osona,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172214,Vilafant,Alt Empordà,2021,TRUE,2016,2016,reports,established,0.2,0.0984,0.335,0.0402,0.0188,0.0699,2,TRUE,TRUE
+172229,Vilaür,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172235,Vilajuïga,Alt Empordà,2021,TRUE,2017,2017,reports,established,0.779,0.625,0.904,0.202,0.0997,0.338,10,FALSE,TRUE
+172240,Vilallonga de Ter,Ripollès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172253,Vilamacolum,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172266,Vilamalla,Alt Empordà,2021,TRUE,2014,2014,reports,established,0.503,0.244,0.754,0.182,0.0681,0.329,2,TRUE,TRUE
+172272,Vilamaniscle,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172288,Vilanant,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172305,Vila-sacra,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172327,Vilopriu,Baix Empordà,2021,TRUE,2018,2018,reports,established,0.538,0.3,0.769,0.0779,0.0248,0.17,2,TRUE,TRUE
+172333,Vilobí d'Onyar,Selva,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+172348,Biure,Alt Empordà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+179011,"Cruïlles, Monells i Sant Sadurní de l'Heura",Baix Empordà,2021,TRUE,2015,2015,reports,established,0.197,0.0568,0.429,0.016,0.00297,0.045,0,TRUE,FALSE
+179026,Forallac,Baix Empordà,2021,TRUE,2019,2019,reports,established,0.2,0.0826,0.357,0.0218,0.00757,0.0451,2,TRUE,TRUE
+179032,Sant Julià del Llor i Bonmatí,Selva,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250019,Abella de la Conca,Pallars Jussà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250024,Àger,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250030,Agramunt,Urgell,2021,TRUE,2018,2018,reports,established,0.206,0.0827,0.375,0.0164,0.00514,0.0354,2,TRUE,TRUE
+250045,els Alamús,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250058,Alàs i Cerc,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250061,l'Albagés,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250077,Albatàrrec,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250083,Albesa,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250096,l'Albi,Garrigues,2021,TRUE,2016,2016,reports,established,0.258,0.0716,0.555,0.0216,0.00356,0.0649,0,TRUE,FALSE
+250100,Alcanó,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250117,Alcarràs,Segrià,2021,TRUE,2016,2016,reports,established,0.128,0.0398,0.277,0.014,0.0036,0.0338,0,TRUE,FALSE
+250122,Alcoletge,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250138,Alfarràs,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250143,Alfés,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250156,Algerri,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250169,Alguaire,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250175,Alins,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250194,Almacelles,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250208,Almatret,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250215,Almenar,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250220,Alòs de Balaguer,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250236,Alpicat,Segrià,2021,TRUE,2018,2018,reports,established,0.368,0.211,0.555,0.0757,0.0389,0.126,4,TRUE,FALSE
+250241,Alt Àneu,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250254,Naut Aran,Val d'Aran,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250273,Anglesola,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250292,Arbeca,Garrigues,2021,TRUE,2019,2019,reports,established,0.554,0.41,0.685,0.0889,0.0485,0.137,27,FALSE,TRUE
+250306,el Pont de Bar,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250313,Arres,Val d'Aran,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250328,Arsèguel,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250334,Artesa de Lleida,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250349,Artesa de Segre,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250352,la Sentiu de Sió,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250365,Aspa,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250371,les Avellanes i Santa Linya,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250387,Aitona,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250390,Baix Pallars,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250404,Balaguer,Noguera,2021,TRUE,2017,2017,reports,established,0.133,0.0598,0.236,0.0145,0.00586,0.0275,3,TRUE,TRUE
+250411,Barbens,Pla d'Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250426,la Baronia de Rialb,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250432,la Vall de Boí,Alta Ribagorça,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250447,Bassella,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250450,Bausen,Val d'Aran,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250463,Belianes,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250479,Bellcaire d'Urgell,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250485,Bell-lloc d'Urgell,Pla d'Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250498,Bellmunt d'Urgell,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250501,Bellpuig,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250518,Bellver de Cerdanya,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250523,Bellvís,Pla d'Urgell,2021,TRUE,2020,2020,reports,introduced,0.327,0.163,0.498,0.0357,0.0135,0.068,4,TRUE,FALSE
+250539,Benavent de Segrià,Segrià,2021,TRUE,2021,2021,reports,introduced,0.582,0.371,0.812,0.138,0.0611,0.266,4,TRUE,TRUE
+250557,Biosca,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250560,Bovera,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250576,Es Bòrdes,Val d'Aran,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250582,les Borges Blanques,Garrigues,2021,TRUE,2020,2020,reports,established,0.21,0.0908,0.375,0.0257,0.00938,0.0519,2,TRUE,TRUE
+250595,Bossòst,Val d'Aran,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250609,Cabanabona,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250616,Cabó,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250621,Camarasa,Noguera,2021,TRUE,2016,2016,reports,established,0.245,0.057,0.502,0.0237,0.00319,0.0665,0,TRUE,FALSE
+250637,Canejan,Val d'Aran,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250642,Castellar de la Ribera,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250674,Castelldans,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250680,Castellnou de Seana,Pla d'Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250693,Castelló de Farfanya,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250707,Castellserà,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250714,Cava,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250729,Cervera,Segarra,2021,TRUE,2017,2017,reports,established,0.215,0.0969,0.38,0.0215,0.00786,0.0431,3,TRUE,TRUE
+250735,Cervià de les Garrigues,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250740,Ciutadilla,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250753,Clariana de Cardener,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250766,el Cogul,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250772,Coll de Nargó,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250788,Corbins,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250791,Cubells,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250812,l'Espluga Calba,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250827,Espot,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250851,Estaràs,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250864,Esterri d'Àneu,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250870,Esterri de Cardós,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250886,Estamariu,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250899,Farrera,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250925,la Floresta,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250931,Fondarella,Pla d'Urgell,2021,TRUE,2019,2019,reports,established,0.188,0.0698,0.371,0.031,0.0101,0.0675,1,TRUE,TRUE
+250946,Foradada,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250962,la Fuliola,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250978,Fulleda,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250984,Gavet de la Conca,Pallars Jussà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+250997,Golmés,Pla d'Urgell,2021,TRUE,2018,2018,reports,established,0.211,0.067,0.41,0.0297,0.00765,0.0663,1,TRUE,TRUE
+251001,Gósol,Berguedà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251018,la Granadella,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251023,la Granja d'Escarp,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251039,Granyanella,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251044,Granyena de Segarra,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251057,Granyena de les Garrigues,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251095,Guimerà,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251109,Guissona,Segarra,2021,TRUE,2017,2017,reports,established,0.259,0.116,0.432,0.0291,0.0114,0.0535,4,TRUE,FALSE
+251116,Guixers,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251121,Ivars de Noguera,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251137,Ivars d'Urgell,Pla d'Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251142,Ivorra,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251155,Isona i Conca Dellà,Pallars Jussà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251180,Juncosa,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251193,Juneda,Garrigues,2021,TRUE,2016,2016,reports,established,0.229,0.0565,0.476,0.033,0.00576,0.0812,0,TRUE,FALSE
+251207,Lleida,Segrià,2021,TRUE,2015,2015,reports,established,0.177,0.122,0.243,0.03,0.0197,0.0429,57,FALSE,FALSE
+251214,Les,Val d'Aran,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251229,Linyola,Pla d'Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251235,Lladorre,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251240,Lladurs,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251253,Llardecans,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251266,Llavorsí,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251272,Lles de Cerdanya,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251288,Llimiana,Pallars Jussà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251291,Llobera,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251305,Maldà,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251312,Massalcoreig,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251327,Massoteres,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251333,Maials,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251348,Menàrguens,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251351,Miralcamp,Pla d'Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251364,la Molsosa,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251370,Mollerussa,Pla d'Urgell,2021,TRUE,2019,2019,reports,established,0.248,0.148,0.367,0.108,0.0624,0.164,9,TRUE,FALSE
+251386,Montgai,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251399,Montellà i Martinet,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251403,Montferrer i Castellbò,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251410,Montoliu de Segarra,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251425,Montoliu de Lleida,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251431,Montornès de Segarra,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251459,Nalec,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251462,Navès,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251484,Odèn,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251497,Oliana,Alt Urgell,2021,TRUE,2020,2020,reports,established,0.266,0.13,0.455,0.023,0.00778,0.0504,2,TRUE,TRUE
+251500,Oliola,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251517,Olius,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251522,les Oluges,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251538,els Omellons,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251543,els Omells de na Gaia,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251556,Organyà,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251569,Os de Balaguer,Noguera,2021,TRUE,2021,2021,reports,introduced,0.299,0.13,0.52,0.0257,0.00652,0.0634,1,TRUE,TRUE
+251575,Ossó de Sió,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251581,el Palau d'Anglesola,Pla d'Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251615,Conca de Dalt,Pallars Jussà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251636,la Coma i la Pedra,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251641,Penelles,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251654,Peramola,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251667,Pinell de Solsonès,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251673,Pinós,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251689,el Poal,Pla d'Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251692,la Pobla de Cérvoles,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251706,Bellaguarda,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251713,la Pobla de Segur,Pallars Jussà,2021,TRUE,2019,2019,reports,established,0.436,0.221,0.671,0.0726,0.0236,0.164,4,TRUE,FALSE
+251728,Ponts,Noguera,2021,TRUE,2019,2019,reports,established,0.29,0.138,0.472,0.037,0.0129,0.0734,3,TRUE,FALSE
+251734,el Pont de Suert,Alta Ribagorça,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251749,la Portella,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251752,Prats i Sansor,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251765,Preixana,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251771,Preixens,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251790,Prullans,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251804,Puiggròs,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251811,Puigverd d'Agramunt,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251826,Puigverd de Lleida,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251832,Rialp,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251850,Ribera d'Urgellet,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251863,Riner,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251898,Rosselló,Segrià,2021,TRUE,2018,2018,reports,established,0.583,0.346,0.791,0.139,0.0606,0.245,2,TRUE,TRUE
+251902,Salàs de Pallars,Pallars Jussà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251919,Sanaüja,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251924,Sant Guim de Freixenet,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251930,Sant Llorenç de Morunys,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251945,Sant Ramon,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251961,Sant Esteve de la Sarga,Pallars Jussà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+251977,Sant Guim de la Plana,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252000,Sarroca de Lleida,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252017,Sarroca de Bellera,Pallars Jussà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252022,Senterada,Pallars Jussà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252038,la Seu d'Urgell,Alt Urgell,2021,TRUE,2018,2018,reports,introduced,0.146,0.0511,0.278,0.0276,0.00863,0.0555,1,TRUE,TRUE
+252043,Seròs,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252056,Sidamon,Pla d'Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252069,el Soleràs,Garrigues,2021,TRUE,2020,2020,reports,reported,0.537,0.21,0.847,0.0717,0.0114,0.199,1,TRUE,TRUE
+252075,Solsona,Solsonès,2021,TRUE,2016,2016,reports,established,0.21,0.0934,0.365,0.0392,0.0156,0.0744,10,FALSE,TRUE
+252081,Soriguera,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252094,Sort,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252108,Soses,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252115,Sudanell,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252120,Sunyer,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252154,Talarn,Pallars Jussà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252167,Talavera,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252173,Tàrrega,Urgell,2021,TRUE,2015,2015,reports,established,0.22,0.123,0.344,0.0196,0.00962,0.0343,19,FALSE,FALSE
+252189,Tarrés,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252192,Tarroja de Segarra,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252206,Térmens,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252213,Tírvia,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252228,Tiurana,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252234,Torà,Solsonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252249,els Torms,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252252,Tornabous,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252265,Torrebesses,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252271,la Torre de Cabdella,Pallars Jussà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252287,Torrefarrera,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252304,Torregrossa,Pla d'Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252311,Torrelameu,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252326,Torres de Segre,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252332,Torre-serona,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252347,Tremp,Pallars Jussà,2021,TRUE,2020,2020,reports,established,0.441,0.222,0.692,0.0653,0.0188,0.152,3,TRUE,FALSE
+252385,Vallbona de les Monges,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252398,les Valls de Valira,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252402,Vallfogona de Balaguer,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252424,Verdú,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252430,Vielha e Mijaran,Val d'Aran,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252445,Vilagrassa,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252458,Vilaller,Alta Ribagorça,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252477,Vilamòs,Val d'Aran,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252483,Vilanova de Bellpuig,Pla d'Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252496,Vilanova de l'Aguda,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252509,Vilanova de Meià,Noguera,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252516,Vilanova de Segrià,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252521,Vila-sana,Pla d'Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252537,el Vilosell,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252542,Vilanova de la Barca,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+252555,Vinaixa,Garrigues,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259010,Vall de Cardós,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259025,Sant Martí de Riucorb,Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259031,la Guingueta d'Àneu,Pallars Sobirà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259046,Castell de Mur,Pallars Jussà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259059,Ribera d'Ondara,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259062,les Valls d'Aguilar,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259078,Torrefeta i Florejacs,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259084,Fígols i Alinyà,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259097,la Vansa i Fórnols,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259101,Josa i Tuixén,Alt Urgell,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259118,els Plans de Sió,Segarra,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259123,Gimenells i el Pla de la Font,Segrià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+259139,Riu de Cerdanya,Cerdanya,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430017,Aiguamúrcia,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430022,Albinyana,Baix Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430038,l'Albiol,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430043,Alcanar,Montsià,2021,TRUE,2021,2021,reports,established,0.382,0.174,0.639,0.0585,0.0209,0.124,2,TRUE,TRUE
+430056,Alcover,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430069,Aldover,Baix Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430075,l'Aleixar,Baix Camp,2021,TRUE,2019,2019,reports,established,0.237,0.0904,0.48,0.0157,0.00457,0.0387,1,TRUE,TRUE
+430081,Alfara de Carles,Baix Ebre,2021,TRUE,2018,2018,reports,established,0.655,0.423,0.852,0.134,0.0422,0.285,3,TRUE,TRUE
+430094,Alforja,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430108,Alió,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430115,Almoster,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430120,Altafulla,Tarragonès,2021,TRUE,2014,2014,reports,established,0.282,0.178,0.402,0.085,0.0521,0.125,12,FALSE,FALSE
+430136,l'Ametlla de Mar,Baix Ebre,2021,TRUE,2015,2015,reports,established,0.728,0.611,0.831,0.131,0.0879,0.187,31,FALSE,FALSE
+430141,Amposta,Montsià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430154,Arbolí,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430167,l'Arboç,Baix Penedès,2021,TRUE,2015,2015,reports,established,0.112,0.0211,0.263,0.0222,0.00381,0.0546,0,TRUE,FALSE
+430173,l'Argentera,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430189,Arnes,Terra Alta,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430192,Ascó,Ribera d'Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430206,Banyeres del Penedès,Baix Penedès,2021,TRUE,2016,2016,reports,established,0.185,0.0614,0.345,0.0386,0.012,0.0761,1,TRUE,TRUE
+430213,Barberà de la Conca,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430228,Batea,Terra Alta,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430234,Bellmunt del Priorat,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430249,Bellvei,Baix Penedès,2021,TRUE,2017,2017,reports,established,0.196,0.0684,0.358,0.0391,0.0127,0.0754,2,TRUE,TRUE
+430252,Benifallet,Baix Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430265,Benissanet,Ribera d'Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430271,la Bisbal de Montsant,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430287,la Bisbal del Penedès,Baix Penedès,2021,TRUE,2015,2015,reports,established,0.321,0.119,0.567,0.0493,0.0151,0.104,1,TRUE,TRUE
+430290,Blancafort,Conca de Barberà,2021,TRUE,2016,2016,reports,established,0.342,0.0806,0.697,0.0244,0.00272,0.0783,0,TRUE,FALSE
+430304,Bonastre,Baix Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430311,les Borges del Camp,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430326,Bot,Terra Alta,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430332,Botarell,Baix Camp,2021,TRUE,2020,2020,reports,established,0.257,0.103,0.45,0.0264,0.00898,0.0529,1,TRUE,TRUE
+430347,Bràfim,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430350,Cabacés,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430363,Cabra del Camp,Alt Camp,2021,TRUE,2014,2014,reports,established,0.209,0.0701,0.401,0.0156,0.00436,0.0341,0,TRUE,FALSE
+430379,Calafell,Baix Penedès,2021,TRUE,2014,2014,reports,established,0.199,0.126,0.278,0.0794,0.0498,0.112,37,FALSE,FALSE
+430385,Cambrils,Baix Camp,2021,TRUE,2015,2015,reports,established,0.245,0.183,0.315,0.0718,0.0522,0.0952,48,FALSE,FALSE
+430398,Capafonts,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430402,Capçanes,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430419,Caseres,Terra Alta,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430424,Castellvell del Camp,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430430,el Catllar,Tarragonès,2021,TRUE,2020,2020,reports,established,0.233,0.124,0.37,0.0348,0.0179,0.0581,3,TRUE,FALSE
+430445,la Sénia,Montsià,2021,TRUE,2017,2017,reports,established,0.243,0.0853,0.466,0.0275,0.00643,0.069,3,TRUE,TRUE
+430458,Colldejou,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430461,Conesa,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430477,Constantí,Tarragonès,2021,TRUE,2018,2018,reports,established,0.4,0.259,0.546,0.105,0.0593,0.163,9,TRUE,FALSE
+430483,Corbera d'Ebre,Terra Alta,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430496,Cornudella de Montsant,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430509,Creixell,Tarragonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430516,Cunit,Baix Penedès,2021,TRUE,2014,2014,reports,established,0.142,0.0802,0.23,0.0609,0.0341,0.099,12,FALSE,FALSE
+430521,Xerta,Baix Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430537,Duesaigües,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430542,l'Espluga de Francolí,Conca de Barberà,2021,TRUE,2015,2015,reports,established,0.168,0.0481,0.353,0.0139,0.00313,0.0351,0,TRUE,FALSE
+430555,Falset,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430568,la Fatarella,Terra Alta,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430574,la Febró,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430580,la Figuera,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430593,Figuerola del Camp,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430607,Flix,Ribera d'Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430614,Forès,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430629,Freginals,Montsià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430635,la Galera,Montsià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430640,Gandesa,Terra Alta,2021,TRUE,2021,2021,reports,established,0.393,0.164,0.678,0.0475,0.0108,0.122,1,TRUE,TRUE
+430653,Garcia,Ribera d'Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430666,els Garidells,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430672,Ginestar,Ribera d'Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430688,Godall,Montsià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430691,Gratallops,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430705,els Guiamets,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430712,Horta de Sant Joan,Terra Alta,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430727,el Lloar,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430733,Llorac,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430748,Llorenç del Penedès,Baix Penedès,2021,TRUE,2020,2020,reports,established,0.254,0.087,0.512,0.0571,0.0182,0.125,1,TRUE,TRUE
+430751,Margalef,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430764,Marçà,Priorat,2021,TRUE,2015,2015,reports,established,0.27,0.0741,0.55,0.0233,0.00375,0.0627,0,TRUE,FALSE
+430770,Mas de Barberans,Montsià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430786,Masdenverge,Montsià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430799,Masllorenç,Baix Penedès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430803,la Masó,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430810,Maspujols,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430825,el Masroig,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430831,el Milà,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430846,Miravet,Ribera d'Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430859,el Molar,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430862,Montblanc,Conca de Barberà,2021,TRUE,2019,2019,reports,established,0.348,0.204,0.506,0.0405,0.0184,0.0752,10,FALSE,FALSE
+430884,Montbrió del Camp,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430897,Montferri,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430901,el Montmell,Baix Penedès,2021,TRUE,2019,2019,reports,established,0.285,0.13,0.499,0.018,0.00645,0.0389,2,TRUE,TRUE
+430918,Mont-ral,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430923,Mont-roig del Camp,Baix Camp,2021,TRUE,2017,2017,reports,established,0.437,0.352,0.534,0.0813,0.062,0.106,83,FALSE,FALSE
+430939,Móra d'Ebre,Ribera d'Ebre,2021,TRUE,2014,2014,reports,established,0.258,0.0801,0.51,0.028,0.00628,0.0708,0,TRUE,FALSE
+430944,Móra la Nova,Ribera d'Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430957,el Morell,Tarragonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430960,la Morera de Montsant,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430976,la Nou de Gaià,Tarragonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430982,Nulles,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+430995,la Palma d'Ebre,Ribera d'Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431009,els Pallaresos,Tarragonès,2021,TRUE,2018,2018,reports,established,0.4,0.231,0.592,0.117,0.064,0.182,3,TRUE,TRUE
+431016,Passanant i Belltall,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431021,Paüls,Baix Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431037,Perafort,Tarragonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431042,el Perelló,Baix Ebre,2021,TRUE,2018,2018,reports,established,0.578,0.342,0.794,0.0818,0.0274,0.179,3,TRUE,FALSE
+431055,les Piles de Gaià,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431068,el Pinell de Brai,Terra Alta,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431074,Pira,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431080,el Pla de Santa Maria,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431093,la Pobla de Mafumet,Tarragonès,2021,TRUE,2020,2020,reports,established,0.142,0.0465,0.288,0.0607,0.0187,0.128,1,TRUE,TRUE
+431107,la Pobla de Massaluca,Terra Alta,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431114,la Pobla de Montornès,Tarragonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431129,Poboleda,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431135,el Pont d'Armentera,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431140,Porrera,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431153,Pradell de la Teixeta,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431166,Prades,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431172,Prat de Comte,Terra Alta,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431188,Pratdip,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431191,Puigpelat,Alt Camp,2021,TRUE,2018,2018,reports,established,0.341,0.138,0.598,0.0524,0.0172,0.111,2,TRUE,TRUE
+431205,Querol,Alt Camp,2021,TRUE,2018,2018,reports,established,0.373,0.143,0.645,0.0266,0.00635,0.0649,1,TRUE,TRUE
+431212,Rasquera,Ribera d'Ebre,2021,TRUE,2015,2015,reports,established,0.362,0.0944,0.701,0.034,0.00423,0.104,0,TRUE,FALSE
+431227,Renau,Tarragonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431233,Reus,Baix Camp,2021,TRUE,2014,2014,reports,established,0.0697,0.0458,0.101,0.0227,0.0147,0.0331,35,FALSE,FALSE
+431248,la Riba,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431251,Riba-roja d'Ebre,Ribera d'Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431264,la Riera de Gaià,Tarragonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431270,Riudecanyes,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431286,Riudecols,Baix Camp,2021,TRUE,2019,2019,reports,established,0.579,0.338,0.794,0.0732,0.0228,0.159,2,TRUE,TRUE
+431299,Riudoms,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431303,Rocafort de Queralt,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431310,Roda de Berà,Tarragonès,2021,TRUE,2015,2015,reports,established,0.312,0.22,0.413,0.0929,0.0633,0.126,19,FALSE,FALSE
+431325,Rodonyà,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431331,Roquetes,Baix Ebre,2021,TRUE,2015,2015,reports,established,0.417,0.199,0.641,0.0387,0.012,0.0814,2,TRUE,TRUE
+431346,el Rourell,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431359,Salomó,Tarragonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431362,la Ràpita,Montsià,2021,TRUE,2015,2015,reports,established,0.157,0.0529,0.316,0.0204,0.00589,0.0493,4,TRUE,FALSE
+431378,Sant Jaume dels Domenys,Baix Penedès,2021,TRUE,2014,2014,reports,established,0.217,0.0579,0.454,0.0192,0.0042,0.0448,0,TRUE,FALSE
+431384,Santa Bàrbara,Montsià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431397,Santa Coloma de Queralt,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431401,Santa Oliva,Baix Penedès,2021,TRUE,2020,2020,reports,established,0.107,0.039,0.212,0.037,0.013,0.0756,1,TRUE,TRUE
+431418,Pontils,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431423,Sarral,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431439,Savallà del Comtat,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431444,la Secuita,Tarragonès,2021,TRUE,2018,2018,reports,established,0.39,0.199,0.605,0.0325,0.013,0.0622,2,TRUE,TRUE
+431457,la Selva del Camp,Baix Camp,2021,TRUE,2015,2015,reports,established,0.139,0.0609,0.248,0.0196,0.00789,0.0379,3,TRUE,TRUE
+431460,Senan,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431476,Solivella,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431482,Tarragona,Tarragonès,2021,TRUE,2014,2014,reports,established,0.224,0.16,0.29,0.0849,0.0591,0.112,86,FALSE,FALSE
+431495,Tivenys,Baix Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431508,Tivissa,Ribera d'Ebre,2021,TRUE,2015,2015,reports,established,0.334,0.1,0.637,0.0352,0.00503,0.103,0,TRUE,FALSE
+431515,la Torre de Fontaubella,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431520,la Torre de l'Espanyol,Ribera d'Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431536,Torredembarra,Tarragonès,2021,TRUE,2014,2014,reports,established,0.198,0.118,0.292,0.086,0.0504,0.128,10,FALSE,FALSE
+431541,Torroja del Priorat,Priorat,2021,TRUE,2016,2016,reports,established,0.336,0.0709,0.687,0.0345,0.00289,0.105,0,TRUE,FALSE
+431554,Tortosa,Baix Ebre,2021,TRUE,2014,2014,reports,established,0.229,0.123,0.37,0.0239,0.011,0.0438,5,TRUE,FALSE
+431567,Ulldecona,Montsià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431573,Ulldemolins,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431589,Vallclara,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431592,Vallfogona de Riucorb,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431606,Vallmoll,Alt Camp,2021,TRUE,2015,2015,reports,established,0.317,0.14,0.524,0.0421,0.0155,0.0813,2,TRUE,TRUE
+431613,Valls,Alt Camp,2021,TRUE,2018,2018,reports,established,0.0964,0.0431,0.172,0.0161,0.00684,0.0297,3,TRUE,TRUE
+431628,Vandellòs i l'Hospitalet de l'Infant,Baix Camp,2021,TRUE,2015,2015,reports,established,0.0814,0.0259,0.172,0.00669,0.00186,0.0158,0,TRUE,FALSE
+431634,el Vendrell,Baix Penedès,2021,TRUE,2015,2015,reports,established,0.169,0.112,0.24,0.0465,0.0304,0.0679,25,FALSE,FALSE
+431649,Vespella de Gaià,Tarragonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431652,Vilabella,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431665,Vilallonga del Camp,Tarragonès,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431671,Vilanova d'Escornalbou,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431687,Vilanova de Prades,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431690,Vilaplana,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431704,Vila-rodona,Alt Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431711,Vila-seca,Tarragonès,2021,TRUE,2015,2015,reports,established,0.119,0.0567,0.208,0.0428,0.0198,0.0762,5,TRUE,FALSE
+431726,Vilaverd,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431732,la Vilella Alta,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431747,la Vilella Baixa,Priorat,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431750,Vilalba dels Arcs,Terra Alta,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431763,Vimbodí i Poblet,Conca de Barberà,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431779,Vinebre,Ribera d'Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+431785,Vinyols i els Arcs,Baix Camp,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+439018,Deltebre,Baix Ebre,2021,TRUE,2021,2021,reports,established,0.28,0.115,0.499,0.0273,0.00883,0.0572,1,TRUE,TRUE
+439023,Sant Jaume d'Enveja,Montsià,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+439039,Camarles,Baix Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+439044,l'Aldea,Baix Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+439057,Salou,Tarragonès,2021,TRUE,2015,2015,reports,established,0.236,0.159,0.322,0.13,0.0864,0.18,26,FALSE,FALSE
+439060,l'Ampolla,Baix Ebre,2021,FALSE,,,,,,,,,,,,FALSE,FALSE
+439076,la Canonja,Tarragonès,2021,TRUE,2020,2020,reports,established,0.0997,0.0323,0.216,0.0568,0.0178,0.126,1,TRUE,TRUE
