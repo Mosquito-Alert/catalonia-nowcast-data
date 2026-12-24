@@ -2,84 +2,84 @@
   "region": "catalonia",
   "tier": "T1",
   "measures": ["smart_trap_catch"],
-  "issue_date": "2026-12-23",
-  "last_day": "2026-12-16",
+  "issue_date": "2026-12-24",
+  "last_day": "2026-12-17",
   "years": [2025, 2026],
   "inputs": {
-    "weather": "2026-12-16",
-    "smart_traps": "2026-12-18"
+    "weather": "2026-12-17",
+    "smart_traps": "2026-12-19"
   },
   "city": {
-    "date": "2026-12-23",
-    "smart_trap_catch_mean": 0.01114,
-    "smart_trap_catch_q05": 0.006194,
-    "smart_trap_catch_q95": 0.01953
+    "date": "2026-12-24",
+    "smart_trap_catch_mean": 0.016,
+    "smart_trap_catch_q05": 0.008566,
+    "smart_trap_catch_q95": 0.02681
   },
   "provisional": {
-    "first_day": "2026-12-17",
-    "last_day": "2026-12-23",
+    "first_day": "2026-12-18",
+    "last_day": "2026-12-24",
     "days": 7,
     "weather": "ECMWF IFS (Open-Meteo), corrected towards the weather record"
   },
   "hourly": {
-    "first_hour_utc": "2026-12-22T23:00Z",
-    "last_hour_utc": "2026-12-29T22:00Z",
+    "first_hour_utc": "2026-12-23T23:00Z",
+    "last_hour_utc": "2026-12-30T22:00Z",
     "days": [
-      {
-        "date": "2026-12-23",
-        "sunrise_utc": "2026-12-23T07:18Z",
-        "sunset_utc": "2026-12-23T16:27Z",
-        "smart_trap_catch_mean": 0.01105,
-        "smart_trap_catch_q05": 0.006157,
-        "smart_trap_catch_q95": 0.01936
-      },
       {
         "date": "2026-12-24",
         "sunrise_utc": "2026-12-24T07:19Z",
         "sunset_utc": "2026-12-24T16:27Z",
-        "smart_trap_catch_mean": 0.01723,
-        "smart_trap_catch_q05": 0.009344,
-        "smart_trap_catch_q95": 0.03039
+        "smart_trap_catch_mean": 0.01601,
+        "smart_trap_catch_q05": 0.00857,
+        "smart_trap_catch_q95": 0.02682
       },
       {
         "date": "2026-12-25",
         "sunrise_utc": "2026-12-25T07:19Z",
         "sunset_utc": "2026-12-25T16:28Z",
-        "smart_trap_catch_mean": 0.03433,
-        "smart_trap_catch_q05": 0.01841,
-        "smart_trap_catch_q95": 0.06042
+        "smart_trap_catch_mean": 0.03286,
+        "smart_trap_catch_q05": 0.01724,
+        "smart_trap_catch_q95": 0.05515
       },
       {
         "date": "2026-12-26",
         "sunrise_utc": "2026-12-26T07:19Z",
         "sunset_utc": "2026-12-26T16:29Z",
-        "smart_trap_catch_mean": 0.0225,
-        "smart_trap_catch_q05": 0.01212,
-        "smart_trap_catch_q95": 0.03957
+        "smart_trap_catch_mean": 0.02162,
+        "smart_trap_catch_q05": 0.0115,
+        "smart_trap_catch_q95": 0.03621
       },
       {
         "date": "2026-12-27",
         "sunrise_utc": "2026-12-27T07:20Z",
         "sunset_utc": "2026-12-27T16:29Z",
-        "smart_trap_catch_mean": 0.009515,
-        "smart_trap_catch_q05": 0.005329,
-        "smart_trap_catch_q95": 0.01676
+        "smart_trap_catch_mean": 0.007907,
+        "smart_trap_catch_q05": 0.004288,
+        "smart_trap_catch_q95": 0.01384
       },
       {
         "date": "2026-12-28",
         "sunrise_utc": "2026-12-28T07:20Z",
         "sunset_utc": "2026-12-28T16:30Z",
-        "smart_trap_catch_mean": 0.009616,
-        "smart_trap_catch_q05": 0.00539,
-        "smart_trap_catch_q95": 0.01674
+        "smart_trap_catch_mean": 0.009033,
+        "smart_trap_catch_q05": 0.004999,
+        "smart_trap_catch_q95": 0.01576
       },
       {
         "date": "2026-12-29",
         "sunrise_utc": "2026-12-29T07:20Z",
         "sunset_utc": "2026-12-29T16:31Z",
-        "smart_trap_catch_mean": 0.005896,
-        "smart_trap_catch_q05": 0.003166,
-        "smart_trap_catch_q95": 0.01036
+        "smart_trap_catch_mean": 0.008363,
+        "smart_trap_catch_q05": 0.004532,
+        "smart_trap_catch_q95": 0.01456
+      },
+      {
+        "date": "2026-12-30",
+        "sunrise_utc": "2026-12-30T07:20Z",
+        "sunset_utc": "2026-12-30T16:31Z",
+        "smart_trap_catch_mean": 0.003976,
+        "smart_trap_catch_q05": 0.001859,
+        "smart_trap_catch_q95": 0.007584
       }
     ],
     "measure": "expected catch of one smart trap per hour"
