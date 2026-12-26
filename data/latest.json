@@ -2,84 +2,84 @@
   "region": "catalonia",
   "tier": "T1",
   "measures": ["smart_trap_catch"],
-  "issue_date": "2026-12-25",
-  "last_day": "2026-12-18",
+  "issue_date": "2026-12-26",
+  "last_day": "2026-12-19",
   "years": [2025, 2026],
   "inputs": {
-    "weather": "2026-12-18",
-    "smart_traps": "2026-12-20"
+    "weather": "2026-12-19",
+    "smart_traps": "2026-12-21"
   },
   "city": {
-    "date": "2026-12-25",
-    "smart_trap_catch_mean": 0.0318,
-    "smart_trap_catch_q05": 0.01706,
-    "smart_trap_catch_q95": 0.05673
+    "date": "2026-12-26",
+    "smart_trap_catch_mean": 0.02324,
+    "smart_trap_catch_q05": 0.01355,
+    "smart_trap_catch_q95": 0.04098
   },
   "provisional": {
-    "first_day": "2026-12-19",
-    "last_day": "2026-12-25",
+    "first_day": "2026-12-20",
+    "last_day": "2026-12-26",
     "days": 7,
     "weather": "ECMWF IFS (Open-Meteo), corrected towards the weather record"
   },
   "hourly": {
-    "first_hour_utc": "2026-12-24T23:00Z",
-    "last_hour_utc": "2026-12-31T22:00Z",
+    "first_hour_utc": "2026-12-25T23:00Z",
+    "last_hour_utc": "2027-01-01T22:00Z",
     "days": [
-      {
-        "date": "2026-12-25",
-        "sunrise_utc": "2026-12-25T07:19Z",
-        "sunset_utc": "2026-12-25T16:28Z",
-        "smart_trap_catch_mean": 0.0318,
-        "smart_trap_catch_q05": 0.01706,
-        "smart_trap_catch_q95": 0.05673
-      },
       {
         "date": "2026-12-26",
         "sunrise_utc": "2026-12-26T07:19Z",
         "sunset_utc": "2026-12-26T16:29Z",
-        "smart_trap_catch_mean": 0.02078,
-        "smart_trap_catch_q05": 0.01184,
-        "smart_trap_catch_q95": 0.03717
+        "smart_trap_catch_mean": 0.02304,
+        "smart_trap_catch_q05": 0.01346,
+        "smart_trap_catch_q95": 0.0407
       },
       {
         "date": "2026-12-27",
         "sunrise_utc": "2026-12-27T07:20Z",
         "sunset_utc": "2026-12-27T16:29Z",
-        "smart_trap_catch_mean": 0.01066,
-        "smart_trap_catch_q05": 0.00628,
-        "smart_trap_catch_q95": 0.02008
+        "smart_trap_catch_mean": 0.01027,
+        "smart_trap_catch_q05": 0.006178,
+        "smart_trap_catch_q95": 0.01841
       },
       {
         "date": "2026-12-28",
         "sunrise_utc": "2026-12-28T07:20Z",
         "sunset_utc": "2026-12-28T16:30Z",
-        "smart_trap_catch_mean": 0.01197,
-        "smart_trap_catch_q05": 0.006968,
-        "smart_trap_catch_q95": 0.02223
+        "smart_trap_catch_mean": 0.01598,
+        "smart_trap_catch_q05": 0.009434,
+        "smart_trap_catch_q95": 0.02867
       },
       {
         "date": "2026-12-29",
         "sunrise_utc": "2026-12-29T07:20Z",
         "sunset_utc": "2026-12-29T16:31Z",
-        "smart_trap_catch_mean": 0.009786,
-        "smart_trap_catch_q05": 0.005789,
-        "smart_trap_catch_q95": 0.01855
+        "smart_trap_catch_mean": 0.01043,
+        "smart_trap_catch_q05": 0.006239,
+        "smart_trap_catch_q95": 0.01892
       },
       {
         "date": "2026-12-30",
         "sunrise_utc": "2026-12-30T07:20Z",
         "sunset_utc": "2026-12-30T16:31Z",
-        "smart_trap_catch_mean": 0.007211,
-        "smart_trap_catch_q05": 0.004288,
-        "smart_trap_catch_q95": 0.0139
+        "smart_trap_catch_mean": 0.009138,
+        "smart_trap_catch_q05": 0.005389,
+        "smart_trap_catch_q95": 0.01677
       },
       {
         "date": "2026-12-31",
         "sunrise_utc": "2026-12-31T07:20Z",
         "sunset_utc": "2026-12-31T16:32Z",
-        "smart_trap_catch_mean": 0.006655,
-        "smart_trap_catch_q05": 0.003909,
-        "smart_trap_catch_q95": 0.01281
+        "smart_trap_catch_mean": 0.007952,
+        "smart_trap_catch_q05": 0.004633,
+        "smart_trap_catch_q95": 0.01402
+      },
+      {
+        "date": "2027-01-01",
+        "sunrise_utc": "2027-01-01T07:21Z",
+        "sunset_utc": "2027-01-01T16:33Z",
+        "smart_trap_catch_mean": 0.004929,
+        "smart_trap_catch_q05": 0.002614,
+        "smart_trap_catch_q95": 0.008701
       }
     ],
     "measure": "expected catch of one smart trap per hour"
